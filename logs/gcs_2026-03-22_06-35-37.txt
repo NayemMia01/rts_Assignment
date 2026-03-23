@@ -1,0 +1,1026 @@
+[2026-03-22T06:35:37.496Z] [INFO ] [SYSTEM         ] ═══════════════════════════════════════════════════
+[2026-03-22T06:35:37.497Z] [INFO ] [SYSTEM         ]   GCS Real-Time Simulation — Satellite Ground Control
+[2026-03-22T06:35:37.497Z] [INFO ] [SYSTEM         ]   Log file: logs/gcs_2026-03-22_06-35-37.txt
+[2026-03-22T06:35:37.497Z] [INFO ] [SYSTEM         ] ═══════════════════════════════════════════════════
+[2026-03-22T06:35:37.497Z] [INFO ] [MAIN           ] Starting GCS Real-Time Simulation
+[2026-03-22T06:35:37.548Z] [INFO ] [MAIN           ] All components running — press Ctrl-C to stop
+[2026-03-22T06:35:37.548Z] [INFO ] [TELEMETRY      ] Listening for OCS telemetry on 127.0.0.1:7001
+[2026-03-22T06:35:37.548Z] [INFO ] [FAULT_MGR      ] Fault manager running
+[2026-03-22T06:35:37.550Z] [INFO ] [MONITOR        ] ══════════════ PERFORMANCE REPORT ══════════════
+[2026-03-22T06:35:37.550Z] [INFO ] [MONITOR        ] Elapsed: 0.0s
+[2026-03-22T06:35:37.550Z] [INFO ] [MONITOR        ] ── Telemetry ─────────────────────────────────
+[2026-03-22T06:35:37.550Z] [INFO ] [MONITOR        ]   Packets received:        0
+[2026-03-22T06:35:37.550Z] [INFO ] [MONITOR        ]   Packets missed/corrupt:  0
+[2026-03-22T06:35:37.550Z] [INFO ] [MONITOR        ]   Loss-of-contact events:  0
+[2026-03-22T06:35:37.550Z] [INFO ] [MONITOR        ]   Avg decode latency:      0.000 ms  (max 0.000 ms)
+[2026-03-22T06:35:37.551Z] [INFO ] [MONITOR        ]   Reception jitter (σ):    0.000 ms
+[2026-03-22T06:35:37.551Z] [INFO ] [MONITOR        ] ── Commands ──────────────────────────────────
+[2026-03-22T06:35:37.551Z] [INFO ] [MONITOR        ]   Dispatched:              0
+[2026-03-22T06:35:37.551Z] [INFO ] [MONITOR        ]   Rejected (interlock):    0
+[2026-03-22T06:35:37.551Z] [INFO ] [MONITOR        ]   Missed deadlines:        0
+[2026-03-22T06:35:37.551Z] [INFO ] [MONITOR        ]   Avg dispatch latency:    0.000 ms
+[2026-03-22T06:35:37.551Z] [INFO ] [MONITOR        ]   Uplink jitter (σ):       0.000 ms
+[2026-03-22T06:35:37.551Z] [INFO ] [MONITOR        ] ── Faults ────────────────────────────────────
+[2026-03-22T06:35:37.553Z] [INFO ] [MONITOR        ]   Faults received:         0
+[2026-03-22T06:35:37.553Z] [INFO ] [MONITOR        ]   Faults resolved:         0
+[2026-03-22T06:35:37.553Z] [INFO ] [MONITOR        ]   Interlock activations:   0
+[2026-03-22T06:35:37.553Z] [INFO ] [MONITOR        ]   Critical ground alerts:  0
+[2026-03-22T06:35:37.553Z] [INFO ] [MONITOR        ]   Avg fault recovery:      0.000 ms  (max 0.000 ms)
+[2026-03-22T06:35:37.553Z] [INFO ] [MONITOR        ] ═════════════════════════════════════════════
+[2026-03-22T06:35:37.698Z] [INFO ] [MOCK_OCS       ] Connecting to GCS telemetry at 127.0.0.1:7001
+[2026-03-22T06:35:37.699Z] [INFO ] [MOCK_OCS       ] Connected to GCS
+[2026-03-22T06:35:37.699Z] [INFO ] [TELEMETRY      ] OCS connected from 127.0.0.1:54354
+[2026-03-22T06:35:37.699Z] [INFO ] [TELEMETRY      ] PKT seq=0000 sensor=Thermal  val= 64.76 lat=0.00ms decode=0.057ms
+[2026-03-22T06:35:37.699Z] [INFO ] [TELEMETRY      ] PKT seq=0000 sensor=Attitude val= 45.21 lat=0.00ms decode=0.026ms
+[2026-03-22T06:35:37.700Z] [INFO ] [TELEMETRY      ] PKT seq=0000 sensor=Power    val= 74.59 lat=0.00ms decode=0.019ms
+[2026-03-22T06:35:37.801Z] [INFO ] [TELEMETRY      ] PKT seq=0001 sensor=Attitude val= 46.91 lat=0.00ms decode=0.053ms
+[2026-03-22T06:35:37.902Z] [INFO ] [TELEMETRY      ] PKT seq=0001 sensor=Thermal  val= 65.68 lat=0.00ms decode=0.063ms
+[2026-03-22T06:35:37.902Z] [INFO ] [TELEMETRY      ] PKT seq=0002 sensor=Attitude val= 45.74 lat=0.00ms decode=0.031ms
+[2026-03-22T06:35:38.005Z] [INFO ] [TELEMETRY      ] PKT seq=0003 sensor=Attitude val= 43.77 lat=0.00ms decode=0.052ms
+[2026-03-22T06:35:38.106Z] [INFO ] [TELEMETRY      ] PKT seq=0002 sensor=Thermal  val= 65.56 lat=0.00ms decode=0.054ms
+[2026-03-22T06:35:38.106Z] [INFO ] [TELEMETRY      ] PKT seq=0004 sensor=Attitude val= 43.80 lat=0.00ms decode=0.021ms
+[2026-03-22T06:35:38.207Z] [INFO ] [TELEMETRY      ] PKT seq=0005 sensor=Attitude val= 43.26 lat=0.00ms decode=0.071ms
+[2026-03-22T06:35:38.207Z] [INFO ] [TELEMETRY      ] PKT seq=0001 sensor=Power    val= 75.00 lat=0.00ms decode=0.042ms
+[2026-03-22T06:35:38.299Z] [INFO ] [TELEMETRY      ] PKT seq=0003 sensor=Thermal  val= 64.62 lat=0.00ms decode=0.058ms
+[2026-03-22T06:35:38.300Z] [INFO ] [TELEMETRY      ] PKT seq=0006 sensor=Attitude val= 45.67 lat=0.00ms decode=0.021ms
+[2026-03-22T06:35:38.401Z] [INFO ] [TELEMETRY      ] PKT seq=0007 sensor=Attitude val= 44.80 lat=0.00ms decode=0.064ms
+[2026-03-22T06:35:38.506Z] [INFO ] [TELEMETRY      ] PKT seq=0004 sensor=Thermal  val= 64.66 lat=0.00ms decode=0.134ms
+[2026-03-22T06:35:38.506Z] [INFO ] [TELEMETRY      ] PKT seq=0008 sensor=Attitude val= 43.50 lat=0.00ms decode=0.079ms
+[2026-03-22T06:35:38.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=1 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:38.552Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=1 type=ThermalControl waited=2.80ms deadline=2ms
+[2026-03-22T06:35:38.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=1 type=ThermalControl priority=1 wait=2.800ms
+[2026-03-22T06:35:38.553Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=1 type=ThermalControl wait=2.800ms
+[2026-03-22T06:35:38.606Z] [INFO ] [TELEMETRY      ] PKT seq=0009 sensor=Attitude val= 46.12 lat=0.00ms decode=0.064ms
+[2026-03-22T06:35:38.708Z] [INFO ] [TELEMETRY      ] PKT seq=0005 sensor=Thermal  val= 63.55 lat=0.00ms decode=0.094ms
+[2026-03-22T06:35:38.708Z] [INFO ] [TELEMETRY      ] PKT seq=0010 sensor=Attitude val= 45.01 lat=0.00ms decode=0.063ms
+[2026-03-22T06:35:38.708Z] [INFO ] [TELEMETRY      ] PKT seq=0002 sensor=Power    val= 75.15 lat=0.00ms decode=0.048ms
+[2026-03-22T06:35:38.811Z] [INFO ] [TELEMETRY      ] PKT seq=0011 sensor=Attitude val= 46.88 lat=0.00ms decode=0.200ms
+[2026-03-22T06:35:38.904Z] [INFO ] [TELEMETRY      ] PKT seq=0006 sensor=Thermal  val= 64.46 lat=0.00ms decode=0.135ms
+[2026-03-22T06:35:38.904Z] [INFO ] [TELEMETRY      ] PKT seq=0012 sensor=Attitude val= 43.15 lat=0.00ms decode=0.088ms
+[2026-03-22T06:35:39.005Z] [INFO ] [TELEMETRY      ] PKT seq=0013 sensor=Attitude val= 46.50 lat=0.00ms decode=0.055ms
+[2026-03-22T06:35:39.108Z] [INFO ] [TELEMETRY      ] PKT seq=0007 sensor=Thermal  val= 63.74 lat=0.00ms decode=0.070ms
+[2026-03-22T06:35:39.108Z] [INFO ] [TELEMETRY      ] PKT seq=0014 sensor=Attitude val= 46.82 lat=0.00ms decode=0.046ms
+[2026-03-22T06:35:39.207Z] [INFO ] [TELEMETRY      ] PKT seq=0015 sensor=Attitude val= 45.84 lat=0.00ms decode=0.056ms
+[2026-03-22T06:35:39.208Z] [INFO ] [TELEMETRY      ] PKT seq=0003 sensor=Power    val= 74.96 lat=0.00ms decode=0.044ms
+[2026-03-22T06:35:39.309Z] [INFO ] [TELEMETRY      ] PKT seq=0008 sensor=Thermal  val= 65.94 lat=0.00ms decode=0.187ms
+[2026-03-22T06:35:39.309Z] [INFO ] [TELEMETRY      ] PKT seq=0016 sensor=Attitude val= 45.32 lat=0.00ms decode=0.088ms
+[2026-03-22T06:35:39.399Z] [INFO ] [TELEMETRY      ] PKT seq=0017 sensor=Attitude val= 44.88 lat=0.00ms decode=0.070ms
+[2026-03-22T06:35:39.511Z] [INFO ] [TELEMETRY      ] PKT seq=0009 sensor=Thermal  val= 65.77 lat=0.00ms decode=0.132ms
+[2026-03-22T06:35:39.512Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Attitude drift=+12.14ms
+[2026-03-22T06:35:39.512Z] [INFO ] [TELEMETRY      ] PKT seq=0018 sensor=Attitude val= 45.56 lat=0.00ms decode=0.092ms
+[2026-03-22T06:35:39.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=2 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:39.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=3 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:35:39.553Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=2 type=ThermalControl waited=3.16ms deadline=2ms
+[2026-03-22T06:35:39.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=2 type=ThermalControl priority=1 wait=3.161ms
+[2026-03-22T06:35:39.553Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=2 type=ThermalControl wait=3.161ms
+[2026-03-22T06:35:39.554Z] [INFO ] [CMD_DISP       ] DISPATCHED id=3 type=PowerManagement priority=2 wait=3.028ms
+[2026-03-22T06:35:39.601Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Attitude drift=-10.09ms
+[2026-03-22T06:35:39.601Z] [INFO ] [TELEMETRY      ] PKT seq=0019 sensor=Attitude val= 45.38 lat=0.00ms decode=0.050ms
+[2026-03-22T06:35:39.701Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Thermal drift=-10.35ms
+[2026-03-22T06:35:39.701Z] [INFO ] [TELEMETRY      ] PKT seq=0010 sensor=Thermal  val= 66.25 lat=0.00ms decode=0.152ms
+[2026-03-22T06:35:39.701Z] [INFO ] [TELEMETRY      ] PKT seq=0020 sensor=Attitude val= 44.85 lat=1.00ms decode=0.120ms
+[2026-03-22T06:35:39.702Z] [INFO ] [TELEMETRY      ] PKT seq=0004 sensor=Power    val= 72.69 lat=1.00ms decode=0.082ms
+[2026-03-22T06:35:39.801Z] [INFO ] [TELEMETRY      ] PKT seq=0021 sensor=Attitude val= 45.92 lat=0.00ms decode=0.097ms
+[2026-03-22T06:35:39.903Z] [INFO ] [TELEMETRY      ] PKT seq=0011 sensor=Thermal  val= 64.95 lat=0.00ms decode=0.107ms
+[2026-03-22T06:35:39.903Z] [INFO ] [TELEMETRY      ] PKT seq=0022 sensor=Attitude val= 43.68 lat=0.00ms decode=0.098ms
+[2026-03-22T06:35:40.006Z] [INFO ] [TELEMETRY      ] PKT seq=0023 sensor=Attitude val= 43.08 lat=0.00ms decode=0.064ms
+[2026-03-22T06:35:40.108Z] [INFO ] [TELEMETRY      ] PKT seq=0012 sensor=Thermal  val= 64.25 lat=0.00ms decode=0.150ms
+[2026-03-22T06:35:40.109Z] [INFO ] [TELEMETRY      ] PKT seq=0024 sensor=Attitude val= 46.23 lat=0.00ms decode=0.183ms
+[2026-03-22T06:35:40.209Z] [INFO ] [TELEMETRY      ] PKT seq=0025 sensor=Attitude val= 43.46 lat=0.00ms decode=0.062ms
+[2026-03-22T06:35:40.210Z] [INFO ] [TELEMETRY      ] PKT seq=0005 sensor=Power    val= 74.19 lat=0.00ms decode=0.029ms
+[2026-03-22T06:35:40.300Z] [INFO ] [TELEMETRY      ] PKT seq=0013 sensor=Thermal  val= 65.78 lat=0.00ms decode=0.063ms
+[2026-03-22T06:35:40.300Z] [INFO ] [TELEMETRY      ] PKT seq=0026 sensor=Attitude val= 45.96 lat=0.00ms decode=0.031ms
+[2026-03-22T06:35:40.401Z] [INFO ] [TELEMETRY      ] PKT seq=0027 sensor=Attitude val= 44.15 lat=0.00ms decode=0.135ms
+[2026-03-22T06:35:40.503Z] [INFO ] [TELEMETRY      ] PKT seq=0014 sensor=Thermal  val= 64.85 lat=0.00ms decode=0.062ms
+[2026-03-22T06:35:40.503Z] [INFO ] [TELEMETRY      ] PKT seq=0028 sensor=Attitude val= 43.42 lat=0.00ms decode=0.085ms
+[2026-03-22T06:35:40.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=4 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:40.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=5 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:35:40.553Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=4 type=ThermalControl waited=2.67ms deadline=2ms
+[2026-03-22T06:35:40.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=4 type=ThermalControl priority=1 wait=2.669ms
+[2026-03-22T06:35:40.553Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=4 type=ThermalControl wait=2.669ms
+[2026-03-22T06:35:40.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=5 type=AdjustAntenna priority=3 wait=3.026ms
+[2026-03-22T06:35:40.605Z] [INFO ] [TELEMETRY      ] PKT seq=0029 sensor=Attitude val= 43.80 lat=0.00ms decode=0.097ms
+[2026-03-22T06:35:40.707Z] [INFO ] [TELEMETRY      ] PKT seq=0015 sensor=Thermal  val= 66.15 lat=0.00ms decode=0.136ms
+[2026-03-22T06:35:40.707Z] [INFO ] [TELEMETRY      ] PKT seq=0030 sensor=Attitude val= 43.61 lat=0.00ms decode=0.086ms
+[2026-03-22T06:35:40.707Z] [INFO ] [TELEMETRY      ] PKT seq=0006 sensor=Power    val= 73.46 lat=0.00ms decode=0.073ms
+[2026-03-22T06:35:40.807Z] [INFO ] [TELEMETRY      ] PKT seq=0031 sensor=Attitude val= 43.81 lat=0.00ms decode=0.133ms
+[2026-03-22T06:35:40.908Z] [INFO ] [TELEMETRY      ] PKT seq=0016 sensor=Thermal  val= 65.88 lat=0.00ms decode=0.095ms
+[2026-03-22T06:35:40.908Z] [INFO ] [TELEMETRY      ] PKT seq=0032 sensor=Attitude val= 45.05 lat=0.00ms decode=0.045ms
+[2026-03-22T06:35:41.007Z] [INFO ] [TELEMETRY      ] PKT seq=0033 sensor=Attitude val= 45.63 lat=0.00ms decode=0.069ms
+[2026-03-22T06:35:41.106Z] [INFO ] [TELEMETRY      ] PKT seq=0017 sensor=Thermal  val= 64.34 lat=0.00ms decode=0.067ms
+[2026-03-22T06:35:41.106Z] [INFO ] [TELEMETRY      ] PKT seq=0034 sensor=Attitude val= 45.02 lat=0.00ms decode=0.036ms
+[2026-03-22T06:35:41.206Z] [INFO ] [TELEMETRY      ] PKT seq=0035 sensor=Attitude val= 44.72 lat=0.00ms decode=0.133ms
+[2026-03-22T06:35:41.206Z] [INFO ] [TELEMETRY      ] PKT seq=0007 sensor=Power    val= 73.41 lat=1.00ms decode=0.107ms
+[2026-03-22T06:35:41.306Z] [INFO ] [TELEMETRY      ] PKT seq=0018 sensor=Thermal  val= 66.47 lat=0.00ms decode=0.073ms
+[2026-03-22T06:35:41.306Z] [INFO ] [TELEMETRY      ] PKT seq=0036 sensor=Attitude val= 43.13 lat=0.00ms decode=0.035ms
+[2026-03-22T06:35:41.409Z] [INFO ] [TELEMETRY      ] PKT seq=0037 sensor=Attitude val= 46.56 lat=0.00ms decode=0.139ms
+[2026-03-22T06:35:41.500Z] [INFO ] [TELEMETRY      ] PKT seq=0019 sensor=Thermal  val= 63.64 lat=0.00ms decode=0.052ms
+[2026-03-22T06:35:41.501Z] [INFO ] [TELEMETRY      ] PKT seq=0038 sensor=Attitude val= 45.01 lat=0.00ms decode=0.039ms
+[2026-03-22T06:35:41.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=6 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:41.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=7 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:35:41.552Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=6 type=ThermalControl waited=2.88ms deadline=2ms
+[2026-03-22T06:35:41.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=6 type=ThermalControl priority=1 wait=2.879ms
+[2026-03-22T06:35:41.552Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=6 type=ThermalControl wait=2.879ms
+[2026-03-22T06:35:41.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=7 type=PowerManagement priority=2 wait=2.778ms
+[2026-03-22T06:35:41.604Z] [INFO ] [TELEMETRY      ] PKT seq=0039 sensor=Attitude val= 43.14 lat=0.00ms decode=0.048ms
+[2026-03-22T06:35:41.705Z] [INFO ] [TELEMETRY      ] PKT seq=0020 sensor=Thermal  val= 64.45 lat=0.00ms decode=0.072ms
+[2026-03-22T06:35:41.705Z] [INFO ] [TELEMETRY      ] PKT seq=0040 sensor=Attitude val= 43.98 lat=0.00ms decode=0.033ms
+[2026-03-22T06:35:41.705Z] [INFO ] [TELEMETRY      ] PKT seq=0008 sensor=Power    val= 75.74 lat=0.00ms decode=0.027ms
+[2026-03-22T06:35:41.808Z] [INFO ] [TELEMETRY      ] PKT seq=0041 sensor=Attitude val= 46.14 lat=0.00ms decode=0.191ms
+[2026-03-22T06:35:41.907Z] [INFO ] [TELEMETRY      ] PKT seq=0021 sensor=Thermal  val= 65.39 lat=0.00ms decode=0.133ms
+[2026-03-22T06:35:41.908Z] [INFO ] [TELEMETRY      ] PKT seq=0042 sensor=Attitude val= 45.30 lat=1.00ms decode=0.092ms
+[2026-03-22T06:35:42.001Z] [INFO ] [TELEMETRY      ] PKT seq=0043 sensor=Attitude val= 44.87 lat=0.00ms decode=0.073ms
+[2026-03-22T06:35:42.103Z] [INFO ] [TELEMETRY      ] PKT seq=0022 sensor=Thermal  val= 64.31 lat=0.00ms decode=0.100ms
+[2026-03-22T06:35:42.103Z] [INFO ] [TELEMETRY      ] PKT seq=0044 sensor=Attitude val= 46.61 lat=0.00ms decode=0.054ms
+[2026-03-22T06:35:42.205Z] [INFO ] [TELEMETRY      ] PKT seq=0045 sensor=Attitude val= 43.64 lat=0.00ms decode=0.073ms
+[2026-03-22T06:35:42.205Z] [INFO ] [TELEMETRY      ] PKT seq=0009 sensor=Power    val= 73.46 lat=0.00ms decode=0.038ms
+[2026-03-22T06:35:42.310Z] [INFO ] [TELEMETRY      ] PKT seq=0023 sensor=Thermal  val= 64.58 lat=0.00ms decode=0.145ms
+[2026-03-22T06:35:42.310Z] [INFO ] [TELEMETRY      ] PKT seq=0046 sensor=Attitude val= 44.78 lat=0.00ms decode=0.088ms
+[2026-03-22T06:35:42.402Z] [INFO ] [TELEMETRY      ] PKT seq=0047 sensor=Attitude val= 44.52 lat=0.00ms decode=0.058ms
+[2026-03-22T06:35:42.507Z] [INFO ] [TELEMETRY      ] PKT seq=0024 sensor=Thermal  val= 63.69 lat=0.00ms decode=0.131ms
+[2026-03-22T06:35:42.507Z] [INFO ] [TELEMETRY      ] PKT seq=0048 sensor=Attitude val= 43.18 lat=0.00ms decode=0.080ms
+[2026-03-22T06:35:42.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=8 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:42.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=9 type=DataDownlink priority=4 urgent=false
+[2026-03-22T06:35:42.552Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=8 type=ThermalControl waited=2.91ms deadline=2ms
+[2026-03-22T06:35:42.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=8 type=ThermalControl priority=1 wait=2.910ms
+[2026-03-22T06:35:42.552Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=8 type=ThermalControl wait=2.910ms
+[2026-03-22T06:35:42.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=9 type=DataDownlink priority=4 wait=2.675ms
+[2026-03-22T06:35:42.610Z] [INFO ] [TELEMETRY      ] PKT seq=0049 sensor=Attitude val= 46.69 lat=0.00ms decode=0.063ms
+[2026-03-22T06:35:42.710Z] [INFO ] [TELEMETRY      ] PKT seq=0025 sensor=Thermal  val= 64.29 lat=0.00ms decode=0.098ms
+[2026-03-22T06:35:42.710Z] [INFO ] [TELEMETRY      ] PKT seq=0050 sensor=Attitude val= 46.31 lat=0.00ms decode=0.031ms
+[2026-03-22T06:35:42.710Z] [INFO ] [TELEMETRY      ] PKT seq=0010 sensor=Power    val= 75.12 lat=0.00ms decode=0.022ms
+[2026-03-22T06:35:42.810Z] [INFO ] [TELEMETRY      ] PKT seq=0051 sensor=Attitude val= 44.83 lat=0.00ms decode=0.144ms
+[2026-03-22T06:35:42.900Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Thermal drift=-10.08ms
+[2026-03-22T06:35:42.900Z] [INFO ] [TELEMETRY      ] PKT seq=0026 sensor=Thermal  val= 66.27 lat=0.00ms decode=0.160ms
+[2026-03-22T06:35:42.900Z] [INFO ] [TELEMETRY      ] PKT seq=0052 sensor=Attitude val= 43.63 lat=0.00ms decode=0.088ms
+[2026-03-22T06:35:43.003Z] [INFO ] [TELEMETRY      ] PKT seq=0053 sensor=Attitude val= 45.16 lat=0.00ms decode=0.095ms
+[2026-03-22T06:35:43.104Z] [INFO ] [TELEMETRY      ] PKT seq=0027 sensor=Thermal  val= 65.90 lat=0.00ms decode=0.135ms
+[2026-03-22T06:35:43.105Z] [INFO ] [TELEMETRY      ] PKT seq=0054 sensor=Attitude val= 46.26 lat=0.00ms decode=0.134ms
+[2026-03-22T06:35:43.205Z] [INFO ] [TELEMETRY      ] PKT seq=0055 sensor=Attitude val= 45.03 lat=0.00ms decode=0.132ms
+[2026-03-22T06:35:43.206Z] [INFO ] [TELEMETRY      ] PKT seq=0011 sensor=Power    val= 74.31 lat=0.00ms decode=0.085ms
+[2026-03-22T06:35:43.309Z] [INFO ] [TELEMETRY      ] PKT seq=0028 sensor=Thermal  val= 66.03 lat=0.00ms decode=0.066ms
+[2026-03-22T06:35:43.309Z] [INFO ] [TELEMETRY      ] PKT seq=0056 sensor=Attitude val= 44.91 lat=0.00ms decode=0.027ms
+[2026-03-22T06:35:43.401Z] [INFO ] [TELEMETRY      ] PKT seq=0057 sensor=Attitude val= 46.17 lat=0.00ms decode=0.054ms
+[2026-03-22T06:35:43.505Z] [INFO ] [TELEMETRY      ] PKT seq=0029 sensor=Thermal  val= 63.94 lat=0.00ms decode=0.133ms
+[2026-03-22T06:35:43.505Z] [INFO ] [TELEMETRY      ] PKT seq=0058 sensor=Attitude val= 44.93 lat=0.00ms decode=0.092ms
+[2026-03-22T06:35:43.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=10 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:43.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=11 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:35:43.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=12 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:35:43.551Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=10 type=ThermalControl waited=2.85ms deadline=2ms
+[2026-03-22T06:35:43.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=10 type=ThermalControl priority=1 wait=2.849ms
+[2026-03-22T06:35:43.552Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=10 type=ThermalControl wait=2.849ms
+[2026-03-22T06:35:43.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=11 type=PowerManagement priority=2 wait=2.638ms
+[2026-03-22T06:35:43.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=12 type=AdjustAntenna priority=3 wait=2.585ms
+[2026-03-22T06:35:43.605Z] [INFO ] [TELEMETRY      ] PKT seq=0059 sensor=Attitude val= 43.46 lat=0.00ms decode=0.052ms
+[2026-03-22T06:35:43.705Z] [INFO ] [TELEMETRY      ] PKT seq=0030 sensor=Thermal  val= 65.64 lat=0.00ms decode=0.134ms
+[2026-03-22T06:35:43.706Z] [INFO ] [TELEMETRY      ] PKT seq=0060 sensor=Attitude val= 43.74 lat=0.00ms decode=0.111ms
+[2026-03-22T06:35:43.706Z] [INFO ] [TELEMETRY      ] PKT seq=0012 sensor=Power    val= 75.71 lat=1.00ms decode=0.148ms
+[2026-03-22T06:35:43.809Z] [INFO ] [TELEMETRY      ] PKT seq=0061 sensor=Attitude val= 46.52 lat=0.00ms decode=0.135ms
+[2026-03-22T06:35:43.900Z] [INFO ] [TELEMETRY      ] PKT seq=0031 sensor=Thermal  val= 64.92 lat=0.00ms decode=0.144ms
+[2026-03-22T06:35:43.900Z] [INFO ] [TELEMETRY      ] PKT seq=0062 sensor=Attitude val= 46.49 lat=0.00ms decode=0.088ms
+[2026-03-22T06:35:44.002Z] [INFO ] [TELEMETRY      ] PKT seq=0063 sensor=Attitude val= 45.10 lat=0.00ms decode=0.131ms
+[2026-03-22T06:35:44.103Z] [INFO ] [TELEMETRY      ] PKT seq=0032 sensor=Thermal  val= 66.32 lat=0.00ms decode=0.072ms
+[2026-03-22T06:35:44.104Z] [INFO ] [TELEMETRY      ] PKT seq=0064 sensor=Attitude val= 44.45 lat=0.00ms decode=0.062ms
+[2026-03-22T06:35:44.205Z] [INFO ] [TELEMETRY      ] PKT seq=0065 sensor=Attitude val= 43.00 lat=0.00ms decode=0.078ms
+[2026-03-22T06:35:44.205Z] [INFO ] [TELEMETRY      ] PKT seq=0013 sensor=Power    val= 72.74 lat=0.00ms decode=0.036ms
+[2026-03-22T06:35:44.306Z] [INFO ] [TELEMETRY      ] PKT seq=0033 sensor=Thermal  val= 65.64 lat=0.00ms decode=0.098ms
+[2026-03-22T06:35:44.307Z] [INFO ] [TELEMETRY      ] PKT seq=0066 sensor=Attitude val= 43.58 lat=0.00ms decode=0.050ms
+[2026-03-22T06:35:44.409Z] [INFO ] [TELEMETRY      ] PKT seq=0067 sensor=Attitude val= 45.85 lat=0.00ms decode=0.064ms
+[2026-03-22T06:35:44.500Z] [INFO ] [TELEMETRY      ] PKT seq=0034 sensor=Thermal  val= 63.92 lat=0.00ms decode=0.157ms
+[2026-03-22T06:35:44.500Z] [INFO ] [TELEMETRY      ] PKT seq=0068 sensor=Attitude val= 44.01 lat=0.00ms decode=0.032ms
+[2026-03-22T06:35:44.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=13 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:44.552Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=13 type=ThermalControl waited=2.36ms deadline=2ms
+[2026-03-22T06:35:44.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=13 type=ThermalControl priority=1 wait=2.361ms
+[2026-03-22T06:35:44.552Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=13 type=ThermalControl wait=2.361ms
+[2026-03-22T06:35:44.604Z] [INFO ] [TELEMETRY      ] PKT seq=0069 sensor=Attitude val= 45.79 lat=0.00ms decode=0.050ms
+[2026-03-22T06:35:44.707Z] [INFO ] [TELEMETRY      ] PKT seq=0035 sensor=Thermal  val= 65.67 lat=0.00ms decode=0.054ms
+[2026-03-22T06:35:44.707Z] [INFO ] [TELEMETRY      ] PKT seq=0070 sensor=Attitude val= 46.23 lat=0.00ms decode=0.026ms
+[2026-03-22T06:35:44.707Z] [INFO ] [TELEMETRY      ] PKT seq=0014 sensor=Power    val= 73.56 lat=0.00ms decode=0.040ms
+[2026-03-22T06:35:44.801Z] [INFO ] [TELEMETRY      ] PKT seq=0071 sensor=Attitude val= 44.86 lat=0.00ms decode=0.059ms
+[2026-03-22T06:35:44.901Z] [INFO ] [TELEMETRY      ] PKT seq=0036 sensor=Thermal  val= 66.37 lat=0.00ms decode=0.097ms
+[2026-03-22T06:35:44.902Z] [INFO ] [TELEMETRY      ] PKT seq=0072 sensor=Attitude val= 46.55 lat=0.00ms decode=0.045ms
+[2026-03-22T06:35:45.004Z] [INFO ] [TELEMETRY      ] PKT seq=0073 sensor=Attitude val= 45.88 lat=0.00ms decode=0.050ms
+[2026-03-22T06:35:45.105Z] [INFO ] [TELEMETRY      ] PKT seq=0037 sensor=Thermal  val= 66.03 lat=0.00ms decode=0.050ms
+[2026-03-22T06:35:45.106Z] [INFO ] [TELEMETRY      ] PKT seq=0074 sensor=Attitude val= 44.19 lat=0.00ms decode=0.026ms
+[2026-03-22T06:35:45.207Z] [INFO ] [TELEMETRY      ] PKT seq=0075 sensor=Attitude val= 45.86 lat=0.00ms decode=0.074ms
+[2026-03-22T06:35:45.208Z] [INFO ] [TELEMETRY      ] PKT seq=0015 sensor=Power    val= 76.10 lat=1.00ms decode=0.107ms
+[2026-03-22T06:35:45.300Z] [INFO ] [TELEMETRY      ] PKT seq=0038 sensor=Thermal  val= 64.39 lat=0.00ms decode=0.094ms
+[2026-03-22T06:35:45.300Z] [INFO ] [TELEMETRY      ] PKT seq=0076 sensor=Attitude val= 46.87 lat=0.00ms decode=0.060ms
+[2026-03-22T06:35:45.401Z] [INFO ] [TELEMETRY      ] PKT seq=0077 sensor=Attitude val= 46.14 lat=0.00ms decode=0.063ms
+[2026-03-22T06:35:45.504Z] [INFO ] [TELEMETRY      ] PKT seq=0039 sensor=Thermal  val= 65.28 lat=0.00ms decode=0.050ms
+[2026-03-22T06:35:45.505Z] [INFO ] [TELEMETRY      ] PKT seq=0078 sensor=Attitude val= 45.60 lat=0.00ms decode=0.021ms
+[2026-03-22T06:35:45.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=14 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:45.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=15 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:35:45.553Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=14 type=ThermalControl waited=2.65ms deadline=2ms
+[2026-03-22T06:35:45.554Z] [INFO ] [CMD_DISP       ] DISPATCHED id=14 type=ThermalControl priority=1 wait=2.651ms
+[2026-03-22T06:35:45.554Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=14 type=ThermalControl wait=2.651ms
+[2026-03-22T06:35:45.554Z] [INFO ] [CMD_DISP       ] DISPATCHED id=15 type=PowerManagement priority=2 wait=2.933ms
+[2026-03-22T06:35:45.608Z] [INFO ] [TELEMETRY      ] PKT seq=0079 sensor=Attitude val= 43.05 lat=0.00ms decode=0.058ms
+[2026-03-22T06:35:45.710Z] [INFO ] [TELEMETRY      ] PKT seq=0040 sensor=Thermal  val= 64.66 lat=0.00ms decode=0.095ms
+[2026-03-22T06:35:45.710Z] [INFO ] [TELEMETRY      ] PKT seq=0080 sensor=Attitude val= 45.94 lat=0.00ms decode=0.072ms
+[2026-03-22T06:35:45.711Z] [INFO ] [TELEMETRY      ] PKT seq=0016 sensor=Power    val= 75.44 lat=0.00ms decode=0.081ms
+[2026-03-22T06:35:45.810Z] [INFO ] [TELEMETRY      ] PKT seq=0081 sensor=Attitude val= 46.13 lat=0.00ms decode=0.052ms
+[2026-03-22T06:35:45.901Z] [INFO ] [TELEMETRY      ] PKT seq=0041 sensor=Thermal  val= 63.90 lat=0.00ms decode=0.062ms
+[2026-03-22T06:35:45.901Z] [INFO ] [TELEMETRY      ] PKT seq=0082 sensor=Attitude val= 45.42 lat=0.00ms decode=0.025ms
+[2026-03-22T06:35:46.000Z] [INFO ] [TELEMETRY      ] PKT seq=0083 sensor=Attitude val= 46.29 lat=0.00ms decode=0.097ms
+[2026-03-22T06:35:46.101Z] [INFO ] [TELEMETRY      ] PKT seq=0042 sensor=Thermal  val= 65.40 lat=0.00ms decode=0.054ms
+[2026-03-22T06:35:46.102Z] [INFO ] [TELEMETRY      ] PKT seq=0084 sensor=Attitude val= 43.16 lat=0.00ms decode=0.039ms
+[2026-03-22T06:35:46.203Z] [INFO ] [TELEMETRY      ] PKT seq=0085 sensor=Attitude val= 45.83 lat=0.00ms decode=0.144ms
+[2026-03-22T06:35:46.204Z] [INFO ] [TELEMETRY      ] PKT seq=0017 sensor=Power    val= 74.34 lat=0.00ms decode=0.077ms
+[2026-03-22T06:35:46.304Z] [INFO ] [TELEMETRY      ] PKT seq=0043 sensor=Thermal  val= 66.48 lat=0.00ms decode=0.143ms
+[2026-03-22T06:35:46.304Z] [INFO ] [TELEMETRY      ] PKT seq=0086 sensor=Attitude val= 46.10 lat=0.00ms decode=0.087ms
+[2026-03-22T06:35:46.403Z] [INFO ] [TELEMETRY      ] PKT seq=0087 sensor=Attitude val= 46.35 lat=0.00ms decode=0.042ms
+[2026-03-22T06:35:46.505Z] [INFO ] [TELEMETRY      ] PKT seq=0044 sensor=Thermal  val= 63.86 lat=0.00ms decode=0.180ms
+[2026-03-22T06:35:46.505Z] [INFO ] [TELEMETRY      ] PKT seq=0088 sensor=Attitude val= 45.03 lat=0.00ms decode=0.082ms
+[2026-03-22T06:35:46.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=16 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:46.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=17 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:35:46.553Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=16 type=ThermalControl waited=2.77ms deadline=2ms
+[2026-03-22T06:35:46.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=16 type=ThermalControl priority=1 wait=2.765ms
+[2026-03-22T06:35:46.553Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=16 type=ThermalControl wait=2.765ms
+[2026-03-22T06:35:46.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=17 type=AdjustAntenna priority=3 wait=2.954ms
+[2026-03-22T06:35:46.607Z] [INFO ] [TELEMETRY      ] PKT seq=0089 sensor=Attitude val= 43.33 lat=0.00ms decode=0.049ms
+[2026-03-22T06:35:46.709Z] [INFO ] [TELEMETRY      ] PKT seq=0045 sensor=Thermal  val= 64.13 lat=0.00ms decode=0.062ms
+[2026-03-22T06:35:46.709Z] [INFO ] [TELEMETRY      ] PKT seq=0090 sensor=Attitude val= 45.75 lat=0.00ms decode=0.026ms
+[2026-03-22T06:35:46.709Z] [INFO ] [TELEMETRY      ] PKT seq=0018 sensor=Power    val= 73.15 lat=0.00ms decode=0.019ms
+[2026-03-22T06:35:46.801Z] [INFO ] [TELEMETRY      ] PKT seq=0091 sensor=Attitude val= 43.77 lat=0.00ms decode=0.132ms
+[2026-03-22T06:35:46.902Z] [INFO ] [TELEMETRY      ] PKT seq=0046 sensor=Thermal  val= 66.42 lat=0.00ms decode=0.053ms
+[2026-03-22T06:35:46.902Z] [INFO ] [TELEMETRY      ] PKT seq=0092 sensor=Attitude val= 45.95 lat=0.00ms decode=0.033ms
+[2026-03-22T06:35:47.004Z] [INFO ] [TELEMETRY      ] PKT seq=0093 sensor=Attitude val= 46.91 lat=0.00ms decode=0.057ms
+[2026-03-22T06:35:47.108Z] [INFO ] [TELEMETRY      ] PKT seq=0047 sensor=Thermal  val= 66.33 lat=0.00ms decode=0.139ms
+[2026-03-22T06:35:47.109Z] [INFO ] [TELEMETRY      ] PKT seq=0094 sensor=Attitude val= 43.07 lat=0.00ms decode=0.090ms
+[2026-03-22T06:35:47.211Z] [INFO ] [TELEMETRY      ] PKT seq=0095 sensor=Attitude val= 46.44 lat=0.00ms decode=0.176ms
+[2026-03-22T06:35:47.211Z] [INFO ] [TELEMETRY      ] PKT seq=0019 sensor=Power    val= 75.87 lat=0.00ms decode=0.078ms
+[2026-03-22T06:35:47.304Z] [INFO ] [TELEMETRY      ] PKT seq=0048 sensor=Thermal  val= 63.69 lat=0.00ms decode=0.124ms
+[2026-03-22T06:35:47.304Z] [INFO ] [TELEMETRY      ] PKT seq=0096 sensor=Attitude val= 46.61 lat=0.00ms decode=0.059ms
+[2026-03-22T06:35:47.407Z] [INFO ] [TELEMETRY      ] PKT seq=0097 sensor=Attitude val= 46.11 lat=0.00ms decode=0.092ms
+[2026-03-22T06:35:47.500Z] [INFO ] [TELEMETRY      ] PKT seq=0049 sensor=Thermal  val= 64.75 lat=0.00ms decode=0.128ms
+[2026-03-22T06:35:47.500Z] [INFO ] [TELEMETRY      ] PKT seq=0098 sensor=Attitude val= 46.00 lat=0.00ms decode=0.078ms
+[2026-03-22T06:35:47.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=18 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:47.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=19 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:35:47.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=20 type=DataDownlink priority=4 urgent=false
+[2026-03-22T06:35:47.550Z] [INFO ] [MONITOR        ] ══════════════ PERFORMANCE REPORT ══════════════
+[2026-03-22T06:35:47.550Z] [INFO ] [MONITOR        ] Elapsed: 10.0s
+[2026-03-22T06:35:47.551Z] [INFO ] [MONITOR        ] ── Telemetry ─────────────────────────────────
+[2026-03-22T06:35:47.551Z] [INFO ] [MONITOR        ]   Packets received:        169
+[2026-03-22T06:35:47.551Z] [INFO ] [MONITOR        ]   Packets missed/corrupt:  0
+[2026-03-22T06:35:47.551Z] [INFO ] [MONITOR        ]   Loss-of-contact events:  0
+[2026-03-22T06:35:47.551Z] [INFO ] [MONITOR        ]   Avg decode latency:      0.081 ms  (max 0.200 ms)
+[2026-03-22T06:35:47.551Z] [INFO ] [MONITOR        ]   Reception jitter (σ):    4.427 ms
+[2026-03-22T06:35:47.551Z] [INFO ] [MONITOR        ] ── Commands ──────────────────────────────────
+[2026-03-22T06:35:47.551Z] [INFO ] [MONITOR        ]   Dispatched:              17
+[2026-03-22T06:35:47.551Z] [INFO ] [MONITOR        ]   Rejected (interlock):    0
+[2026-03-22T06:35:47.551Z] [INFO ] [MONITOR        ]   Missed deadlines:        9
+[2026-03-22T06:35:47.551Z] [INFO ] [MONITOR        ]   Avg dispatch latency:    0.059 ms
+[2026-03-22T06:35:47.551Z] [INFO ] [MONITOR        ]   Uplink jitter (σ):       499.989 ms
+[2026-03-22T06:35:47.552Z] [INFO ] [MONITOR        ] ── Faults ────────────────────────────────────
+[2026-03-22T06:35:47.552Z] [INFO ] [MONITOR        ]   Faults received:         0
+[2026-03-22T06:35:47.552Z] [INFO ] [MONITOR        ]   Faults resolved:         0
+[2026-03-22T06:35:47.552Z] [INFO ] [MONITOR        ]   Interlock activations:   0
+[2026-03-22T06:35:47.552Z] [INFO ] [MONITOR        ]   Critical ground alerts:  0
+[2026-03-22T06:35:47.552Z] [INFO ] [MONITOR        ]   Avg fault recovery:      0.000 ms  (max 0.000 ms)
+[2026-03-22T06:35:47.552Z] [INFO ] [MONITOR        ] ═════════════════════════════════════════════
+[2026-03-22T06:35:47.553Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=18 type=ThermalControl waited=4.03ms deadline=2ms
+[2026-03-22T06:35:47.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=18 type=ThermalControl priority=1 wait=4.027ms
+[2026-03-22T06:35:47.553Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=18 type=ThermalControl wait=4.027ms
+[2026-03-22T06:35:47.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=19 type=PowerManagement priority=2 wait=4.062ms
+[2026-03-22T06:35:47.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=20 type=DataDownlink priority=4 wait=4.117ms
+[2026-03-22T06:35:47.604Z] [INFO ] [TELEMETRY      ] PKT seq=0099 sensor=Attitude val= 45.28 lat=0.00ms decode=0.052ms
+[2026-03-22T06:35:47.705Z] [INFO ] [TELEMETRY      ] PKT seq=0050 sensor=Thermal  val= 65.03 lat=0.00ms decode=0.092ms
+[2026-03-22T06:35:47.705Z] [INFO ] [TELEMETRY      ] PKT seq=0100 sensor=Attitude val= 44.94 lat=0.00ms decode=0.059ms
+[2026-03-22T06:35:47.705Z] [INFO ] [TELEMETRY      ] PKT seq=0020 sensor=Power    val= 77.50 lat=0.00ms decode=0.043ms
+[2026-03-22T06:35:47.804Z] [INFO ] [TELEMETRY      ] PKT seq=0101 sensor=Attitude val= 45.18 lat=0.00ms decode=0.135ms
+[2026-03-22T06:35:47.905Z] [INFO ] [TELEMETRY      ] PKT seq=0051 sensor=Thermal  val= 65.47 lat=0.00ms decode=0.146ms
+[2026-03-22T06:35:47.906Z] [INFO ] [TELEMETRY      ] PKT seq=0102 sensor=Attitude val= 44.26 lat=0.00ms decode=0.088ms
+[2026-03-22T06:35:48.007Z] [INFO ] [TELEMETRY      ] PKT seq=0103 sensor=Attitude val= 46.01 lat=0.00ms decode=0.145ms
+[2026-03-22T06:35:48.110Z] [INFO ] [TELEMETRY      ] PKT seq=0052 sensor=Thermal  val= 66.47 lat=0.00ms decode=0.147ms
+[2026-03-22T06:35:48.111Z] [INFO ] [TELEMETRY      ] PKT seq=0104 sensor=Attitude val= 43.88 lat=0.00ms decode=0.089ms
+[2026-03-22T06:35:48.210Z] [INFO ] [TELEMETRY      ] PKT seq=0105 sensor=Attitude val= 46.95 lat=0.00ms decode=0.133ms
+[2026-03-22T06:35:48.211Z] [INFO ] [TELEMETRY      ] PKT seq=0021 sensor=Power    val= 74.24 lat=0.00ms decode=0.089ms
+[2026-03-22T06:35:48.302Z] [INFO ] [TELEMETRY      ] PKT seq=0053 sensor=Thermal  val= 63.97 lat=0.00ms decode=0.133ms
+[2026-03-22T06:35:48.303Z] [INFO ] [TELEMETRY      ] PKT seq=0106 sensor=Attitude val= 44.04 lat=0.00ms decode=0.074ms
+[2026-03-22T06:35:48.405Z] [INFO ] [TELEMETRY      ] PKT seq=0107 sensor=Attitude val= 44.81 lat=0.00ms decode=0.071ms
+[2026-03-22T06:35:48.508Z] [INFO ] [TELEMETRY      ] PKT seq=0054 sensor=Thermal  val= 63.93 lat=0.00ms decode=0.144ms
+[2026-03-22T06:35:48.509Z] [INFO ] [TELEMETRY      ] PKT seq=0108 sensor=Attitude val= 46.36 lat=0.00ms decode=0.084ms
+[2026-03-22T06:35:48.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=21 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:48.553Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=21 type=ThermalControl waited=2.72ms deadline=2ms
+[2026-03-22T06:35:48.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=21 type=ThermalControl priority=1 wait=2.716ms
+[2026-03-22T06:35:48.553Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=21 type=ThermalControl wait=2.716ms
+[2026-03-22T06:35:48.610Z] [INFO ] [TELEMETRY      ] PKT seq=0109 sensor=Attitude val= 45.76 lat=0.00ms decode=0.076ms
+[2026-03-22T06:35:48.710Z] [INFO ] [TELEMETRY      ] PKT seq=0055 sensor=Thermal  val= 63.63 lat=0.00ms decode=0.126ms
+[2026-03-22T06:35:48.710Z] [INFO ] [TELEMETRY      ] PKT seq=0110 sensor=Attitude val= 43.91 lat=0.00ms decode=0.082ms
+[2026-03-22T06:35:48.711Z] [INFO ] [TELEMETRY      ] PKT seq=0022 sensor=Power    val= 75.24 lat=1.00ms decode=0.072ms
+[2026-03-22T06:35:48.803Z] [INFO ] [TELEMETRY      ] PKT seq=0111 sensor=Attitude val= 46.47 lat=0.00ms decode=0.131ms
+[2026-03-22T06:35:48.904Z] [INFO ] [TELEMETRY      ] PKT seq=0056 sensor=Thermal  val= 64.38 lat=0.00ms decode=0.144ms
+[2026-03-22T06:35:48.905Z] [INFO ] [TELEMETRY      ] PKT seq=0112 sensor=Attitude val= 44.52 lat=0.00ms decode=0.097ms
+[2026-03-22T06:35:49.006Z] [INFO ] [TELEMETRY      ] PKT seq=0113 sensor=Attitude val= 44.02 lat=0.00ms decode=0.131ms
+[2026-03-22T06:35:49.109Z] [INFO ] [TELEMETRY      ] PKT seq=0057 sensor=Thermal  val= 64.76 lat=0.00ms decode=0.093ms
+[2026-03-22T06:35:49.109Z] [INFO ] [TELEMETRY      ] PKT seq=0114 sensor=Attitude val= 43.86 lat=0.00ms decode=0.058ms
+[2026-03-22T06:35:49.202Z] [INFO ] [TELEMETRY      ] PKT seq=0115 sensor=Attitude val= 45.62 lat=0.00ms decode=0.136ms
+[2026-03-22T06:35:49.203Z] [INFO ] [TELEMETRY      ] PKT seq=0023 sensor=Power    val= 72.81 lat=0.00ms decode=0.089ms
+[2026-03-22T06:35:49.304Z] [INFO ] [TELEMETRY      ] PKT seq=0058 sensor=Thermal  val= 63.76 lat=0.00ms decode=0.074ms
+[2026-03-22T06:35:49.304Z] [INFO ] [TELEMETRY      ] PKT seq=0116 sensor=Attitude val= 45.37 lat=0.00ms decode=0.031ms
+[2026-03-22T06:35:49.407Z] [INFO ] [TELEMETRY      ] PKT seq=0117 sensor=Attitude val= 43.41 lat=0.00ms decode=0.092ms
+[2026-03-22T06:35:49.511Z] [INFO ] [TELEMETRY      ] PKT seq=0059 sensor=Thermal  val= 63.62 lat=0.00ms decode=0.062ms
+[2026-03-22T06:35:49.511Z] [INFO ] [TELEMETRY      ] PKT seq=0118 sensor=Attitude val= 45.04 lat=0.00ms decode=0.048ms
+[2026-03-22T06:35:49.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=22 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:49.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=23 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:35:49.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=24 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:35:49.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=22 type=ThermalControl priority=1 wait=1.732ms
+[2026-03-22T06:35:49.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=23 type=PowerManagement priority=2 wait=1.597ms
+[2026-03-22T06:35:49.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=24 type=AdjustAntenna priority=3 wait=1.592ms
+[2026-03-22T06:35:49.603Z] [INFO ] [TELEMETRY      ] PKT seq=0119 sensor=Attitude val= 43.22 lat=0.00ms decode=0.088ms
+[2026-03-22T06:35:49.706Z] [INFO ] [TELEMETRY      ] PKT seq=0060 sensor=Thermal  val= 66.27 lat=0.00ms decode=0.097ms
+[2026-03-22T06:35:49.706Z] [INFO ] [TELEMETRY      ] PKT seq=0120 sensor=Attitude val= 44.60 lat=0.00ms decode=0.047ms
+[2026-03-22T06:35:49.706Z] [INFO ] [TELEMETRY      ] PKT seq=0024 sensor=Power    val= 75.47 lat=0.00ms decode=0.058ms
+[2026-03-22T06:35:49.808Z] [INFO ] [TELEMETRY      ] PKT seq=0121 sensor=Attitude val= 46.63 lat=0.00ms decode=0.130ms
+[2026-03-22T06:35:49.900Z] [INFO ] [TELEMETRY      ] PKT seq=0061 sensor=Thermal  val= 66.47 lat=0.00ms decode=0.155ms
+[2026-03-22T06:35:49.901Z] [INFO ] [TELEMETRY      ] PKT seq=0122 sensor=Attitude val= 46.74 lat=0.00ms decode=0.143ms
+[2026-03-22T06:35:50.002Z] [INFO ] [TELEMETRY      ] PKT seq=0123 sensor=Attitude val= 43.23 lat=0.00ms decode=0.129ms
+[2026-03-22T06:35:50.106Z] [INFO ] [TELEMETRY      ] PKT seq=0062 sensor=Thermal  val= 64.88 lat=0.00ms decode=0.135ms
+[2026-03-22T06:35:50.106Z] [INFO ] [TELEMETRY      ] PKT seq=0124 sensor=Attitude val= 43.59 lat=0.00ms decode=0.083ms
+[2026-03-22T06:35:50.208Z] [INFO ] [TELEMETRY      ] PKT seq=0125 sensor=Attitude val= 43.50 lat=0.00ms decode=0.098ms
+[2026-03-22T06:35:50.208Z] [INFO ] [TELEMETRY      ] PKT seq=0025 sensor=Power    val= 73.15 lat=0.00ms decode=0.046ms
+[2026-03-22T06:35:50.301Z] [INFO ] [TELEMETRY      ] PKT seq=0063 sensor=Thermal  val= 64.00 lat=0.00ms decode=0.130ms
+[2026-03-22T06:35:50.302Z] [INFO ] [TELEMETRY      ] PKT seq=0126 sensor=Attitude val= 43.04 lat=0.00ms decode=0.081ms
+[2026-03-22T06:35:50.404Z] [INFO ] [TELEMETRY      ] PKT seq=0127 sensor=Attitude val= 44.57 lat=0.00ms decode=0.161ms
+[2026-03-22T06:35:50.509Z] [INFO ] [TELEMETRY      ] PKT seq=0064 sensor=Thermal  val= 64.92 lat=0.00ms decode=0.134ms
+[2026-03-22T06:35:50.510Z] [INFO ] [TELEMETRY      ] PKT seq=0128 sensor=Attitude val= 45.55 lat=0.00ms decode=0.074ms
+[2026-03-22T06:35:50.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=25 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:50.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=25 type=ThermalControl priority=1 wait=1.924ms
+[2026-03-22T06:35:50.608Z] [INFO ] [TELEMETRY      ] PKT seq=0129 sensor=Attitude val= 45.96 lat=0.00ms decode=0.070ms
+[2026-03-22T06:35:50.710Z] [INFO ] [TELEMETRY      ] PKT seq=0065 sensor=Thermal  val= 64.92 lat=0.00ms decode=0.092ms
+[2026-03-22T06:35:50.710Z] [INFO ] [TELEMETRY      ] PKT seq=0130 sensor=Attitude val= 46.68 lat=0.00ms decode=0.091ms
+[2026-03-22T06:35:50.711Z] [INFO ] [TELEMETRY      ] PKT seq=0026 sensor=Power    val= 76.61 lat=0.00ms decode=0.072ms
+[2026-03-22T06:35:50.800Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Attitude drift=-10.07ms
+[2026-03-22T06:35:50.800Z] [INFO ] [TELEMETRY      ] PKT seq=0131 sensor=Attitude val= 43.66 lat=0.00ms decode=0.061ms
+[2026-03-22T06:35:50.901Z] [INFO ] [TELEMETRY      ] PKT seq=0066 sensor=Thermal  val= 63.91 lat=0.00ms decode=0.073ms
+[2026-03-22T06:35:50.901Z] [INFO ] [TELEMETRY      ] PKT seq=0132 sensor=Attitude val= 46.16 lat=0.00ms decode=0.034ms
+[2026-03-22T06:35:51.000Z] [INFO ] [TELEMETRY      ] PKT seq=0133 sensor=Attitude val= 45.74 lat=0.00ms decode=0.098ms
+[2026-03-22T06:35:51.104Z] [INFO ] [TELEMETRY      ] PKT seq=0067 sensor=Thermal  val= 66.41 lat=0.00ms decode=0.065ms
+[2026-03-22T06:35:51.104Z] [INFO ] [TELEMETRY      ] PKT seq=0134 sensor=Attitude val= 46.34 lat=0.00ms decode=0.044ms
+[2026-03-22T06:35:51.205Z] [INFO ] [TELEMETRY      ] PKT seq=0135 sensor=Attitude val= 44.47 lat=0.00ms decode=0.057ms
+[2026-03-22T06:35:51.205Z] [INFO ] [TELEMETRY      ] PKT seq=0027 sensor=Power    val= 75.61 lat=0.00ms decode=0.027ms
+[2026-03-22T06:35:51.309Z] [INFO ] [TELEMETRY      ] PKT seq=0068 sensor=Thermal  val= 65.18 lat=0.00ms decode=0.096ms
+[2026-03-22T06:35:51.309Z] [INFO ] [TELEMETRY      ] PKT seq=0136 sensor=Attitude val= 45.67 lat=0.00ms decode=0.051ms
+[2026-03-22T06:35:51.400Z] [INFO ] [TELEMETRY      ] PKT seq=0137 sensor=Attitude val= 43.25 lat=0.00ms decode=0.188ms
+[2026-03-22T06:35:51.502Z] [INFO ] [TELEMETRY      ] PKT seq=0069 sensor=Thermal  val= 65.79 lat=0.00ms decode=0.180ms
+[2026-03-22T06:35:51.502Z] [INFO ] [TELEMETRY      ] PKT seq=0138 sensor=Attitude val= 45.10 lat=0.00ms decode=0.100ms
+[2026-03-22T06:35:51.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=26 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:51.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=27 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:35:51.552Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=26 type=ThermalControl waited=2.32ms deadline=2ms
+[2026-03-22T06:35:51.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=26 type=ThermalControl priority=1 wait=2.316ms
+[2026-03-22T06:35:51.553Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=26 type=ThermalControl wait=2.316ms
+[2026-03-22T06:35:51.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=27 type=PowerManagement priority=2 wait=2.496ms
+[2026-03-22T06:35:51.606Z] [INFO ] [TELEMETRY      ] PKT seq=0139 sensor=Attitude val= 46.01 lat=0.00ms decode=0.077ms
+[2026-03-22T06:35:51.709Z] [INFO ] [TELEMETRY      ] PKT seq=0070 sensor=Thermal  val= 64.90 lat=0.00ms decode=0.146ms
+[2026-03-22T06:35:51.709Z] [INFO ] [TELEMETRY      ] PKT seq=0140 sensor=Attitude val= 43.95 lat=0.00ms decode=0.084ms
+[2026-03-22T06:35:51.710Z] [INFO ] [TELEMETRY      ] PKT seq=0028 sensor=Power    val= 76.01 lat=1.00ms decode=0.078ms
+[2026-03-22T06:35:51.809Z] [INFO ] [TELEMETRY      ] PKT seq=0141 sensor=Attitude val= 43.67 lat=0.00ms decode=0.135ms
+[2026-03-22T06:35:51.909Z] [INFO ] [TELEMETRY      ] PKT seq=0071 sensor=Thermal  val= 65.06 lat=0.00ms decode=0.132ms
+[2026-03-22T06:35:51.910Z] [INFO ] [TELEMETRY      ] PKT seq=0142 sensor=Attitude val= 43.60 lat=0.00ms decode=0.077ms
+[2026-03-22T06:35:52.002Z] [INFO ] [TELEMETRY      ] PKT seq=0143 sensor=Attitude val= 43.37 lat=0.00ms decode=0.136ms
+[2026-03-22T06:35:52.103Z] [INFO ] [TELEMETRY      ] PKT seq=0072 sensor=Thermal  val= 65.98 lat=0.00ms decode=0.133ms
+[2026-03-22T06:35:52.104Z] [INFO ] [TELEMETRY      ] PKT seq=0144 sensor=Attitude val= 44.61 lat=0.00ms decode=0.125ms
+[2026-03-22T06:35:52.205Z] [INFO ] [TELEMETRY      ] PKT seq=0145 sensor=Attitude val= 46.80 lat=0.00ms decode=0.133ms
+[2026-03-22T06:35:52.205Z] [INFO ] [TELEMETRY      ] PKT seq=0029 sensor=Power    val= 77.15 lat=0.00ms decode=0.076ms
+[2026-03-22T06:35:52.308Z] [INFO ] [TELEMETRY      ] PKT seq=0073 sensor=Thermal  val= 65.92 lat=0.00ms decode=0.131ms
+[2026-03-22T06:35:52.308Z] [INFO ] [TELEMETRY      ] PKT seq=0146 sensor=Attitude val= 46.87 lat=0.00ms decode=0.076ms
+[2026-03-22T06:35:52.411Z] [INFO ] [TELEMETRY      ] PKT seq=0147 sensor=Attitude val= 44.52 lat=0.00ms decode=0.159ms
+[2026-03-22T06:35:52.502Z] [INFO ] [TELEMETRY      ] PKT seq=0074 sensor=Thermal  val= 66.25 lat=0.00ms decode=0.106ms
+[2026-03-22T06:35:52.503Z] [INFO ] [TELEMETRY      ] PKT seq=0148 sensor=Attitude val= 44.10 lat=0.00ms decode=0.085ms
+[2026-03-22T06:35:52.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=28 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:52.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=29 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:35:52.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=30 type=DataDownlink priority=4 urgent=false
+[2026-03-22T06:35:52.551Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=28 type=ThermalControl waited=2.58ms deadline=2ms
+[2026-03-22T06:35:52.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=28 type=ThermalControl priority=1 wait=2.580ms
+[2026-03-22T06:35:52.552Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=28 type=ThermalControl wait=2.580ms
+[2026-03-22T06:35:52.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=29 type=AdjustAntenna priority=3 wait=2.506ms
+[2026-03-22T06:35:52.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=30 type=DataDownlink priority=4 wait=2.487ms
+[2026-03-22T06:35:52.605Z] [INFO ] [TELEMETRY      ] PKT seq=0149 sensor=Attitude val= 45.74 lat=0.00ms decode=0.061ms
+[2026-03-22T06:35:52.708Z] [INFO ] [TELEMETRY      ] PKT seq=0075 sensor=Thermal  val= 63.68 lat=0.00ms decode=0.276ms
+[2026-03-22T06:35:52.708Z] [INFO ] [TELEMETRY      ] PKT seq=0150 sensor=Attitude val= 45.61 lat=0.00ms decode=0.041ms
+[2026-03-22T06:35:52.708Z] [INFO ] [TELEMETRY      ] PKT seq=0030 sensor=Power    val= 75.17 lat=0.00ms decode=0.032ms
+[2026-03-22T06:35:52.811Z] [INFO ] [TELEMETRY      ] PKT seq=0151 sensor=Attitude val= 43.75 lat=0.00ms decode=0.128ms
+[2026-03-22T06:35:52.902Z] [INFO ] [TELEMETRY      ] PKT seq=0076 sensor=Thermal  val= 64.54 lat=0.00ms decode=0.070ms
+[2026-03-22T06:35:52.903Z] [INFO ] [TELEMETRY      ] PKT seq=0152 sensor=Attitude val= 44.07 lat=0.00ms decode=0.092ms
+[2026-03-22T06:35:53.006Z] [INFO ] [TELEMETRY      ] PKT seq=0153 sensor=Attitude val= 44.94 lat=0.00ms decode=0.167ms
+[2026-03-22T06:35:53.109Z] [INFO ] [TELEMETRY      ] PKT seq=0077 sensor=Thermal  val= 65.82 lat=0.00ms decode=0.180ms
+[2026-03-22T06:35:53.109Z] [INFO ] [TELEMETRY      ] PKT seq=0154 sensor=Attitude val= 46.38 lat=0.00ms decode=0.076ms
+[2026-03-22T06:35:53.209Z] [INFO ] [TELEMETRY      ] PKT seq=0155 sensor=Attitude val= 44.31 lat=0.00ms decode=0.064ms
+[2026-03-22T06:35:53.209Z] [INFO ] [TELEMETRY      ] PKT seq=0031 sensor=Power    val= 77.18 lat=0.00ms decode=0.033ms
+[2026-03-22T06:35:53.310Z] [INFO ] [TELEMETRY      ] PKT seq=0078 sensor=Thermal  val= 64.70 lat=0.00ms decode=0.069ms
+[2026-03-22T06:35:53.310Z] [INFO ] [TELEMETRY      ] PKT seq=0156 sensor=Attitude val= 46.77 lat=0.00ms decode=0.039ms
+[2026-03-22T06:35:53.401Z] [INFO ] [TELEMETRY      ] PKT seq=0157 sensor=Attitude val= 45.32 lat=0.00ms decode=0.072ms
+[2026-03-22T06:35:53.503Z] [INFO ] [TELEMETRY      ] PKT seq=0079 sensor=Thermal  val= 64.66 lat=0.00ms decode=0.144ms
+[2026-03-22T06:35:53.504Z] [INFO ] [TELEMETRY      ] PKT seq=0158 sensor=Attitude val= 45.81 lat=0.00ms decode=0.085ms
+[2026-03-22T06:35:53.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=31 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:53.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=32 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:35:53.551Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=31 type=ThermalControl waited=2.30ms deadline=2ms
+[2026-03-22T06:35:53.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=31 type=ThermalControl priority=1 wait=2.302ms
+[2026-03-22T06:35:53.552Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=31 type=ThermalControl wait=2.302ms
+[2026-03-22T06:35:53.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=32 type=PowerManagement priority=2 wait=2.269ms
+[2026-03-22T06:35:53.606Z] [INFO ] [TELEMETRY      ] PKT seq=0159 sensor=Attitude val= 43.78 lat=0.00ms decode=0.120ms
+[2026-03-22T06:35:53.707Z] [INFO ] [TELEMETRY      ] PKT seq=0080 sensor=Thermal  val= 65.94 lat=0.00ms decode=0.099ms
+[2026-03-22T06:35:53.707Z] [INFO ] [TELEMETRY      ] PKT seq=0160 sensor=Attitude val= 43.15 lat=0.00ms decode=0.088ms
+[2026-03-22T06:35:53.707Z] [INFO ] [TELEMETRY      ] PKT seq=0032 sensor=Power    val= 73.37 lat=0.00ms decode=0.045ms
+[2026-03-22T06:35:53.811Z] [INFO ] [TELEMETRY      ] PKT seq=0161 sensor=Attitude val= 44.92 lat=0.00ms decode=0.130ms
+[2026-03-22T06:35:53.900Z] [INFO ] [TELEMETRY      ] PKT seq=0081 sensor=Thermal  val= 64.47 lat=0.00ms decode=0.065ms
+[2026-03-22T06:35:53.901Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Attitude drift=-10.59ms
+[2026-03-22T06:35:53.901Z] [INFO ] [TELEMETRY      ] PKT seq=0162 sensor=Attitude val= 43.16 lat=0.00ms decode=0.040ms
+[2026-03-22T06:35:54.003Z] [INFO ] [TELEMETRY      ] PKT seq=0163 sensor=Attitude val= 46.74 lat=0.00ms decode=0.092ms
+[2026-03-22T06:35:54.106Z] [INFO ] [TELEMETRY      ] PKT seq=0082 sensor=Thermal  val= 63.78 lat=0.00ms decode=0.137ms
+[2026-03-22T06:35:54.106Z] [INFO ] [TELEMETRY      ] PKT seq=0164 sensor=Attitude val= 45.17 lat=0.00ms decode=0.081ms
+[2026-03-22T06:35:54.208Z] [INFO ] [TELEMETRY      ] PKT seq=0165 sensor=Attitude val= 44.36 lat=0.00ms decode=0.091ms
+[2026-03-22T06:35:54.208Z] [INFO ] [TELEMETRY      ] PKT seq=0033 sensor=Power    val= 74.97 lat=0.00ms decode=0.052ms
+[2026-03-22T06:35:54.301Z] [INFO ] [TELEMETRY      ] PKT seq=0083 sensor=Thermal  val= 65.37 lat=0.00ms decode=0.073ms
+[2026-03-22T06:35:54.301Z] [INFO ] [TELEMETRY      ] PKT seq=0166 sensor=Attitude val= 43.58 lat=0.00ms decode=0.039ms
+[2026-03-22T06:35:54.403Z] [INFO ] [TELEMETRY      ] PKT seq=0167 sensor=Attitude val= 46.03 lat=0.00ms decode=0.097ms
+[2026-03-22T06:35:54.507Z] [INFO ] [TELEMETRY      ] PKT seq=0084 sensor=Thermal  val= 63.69 lat=0.00ms decode=0.059ms
+[2026-03-22T06:35:54.508Z] [INFO ] [TELEMETRY      ] PKT seq=0168 sensor=Attitude val= 45.64 lat=0.00ms decode=0.053ms
+[2026-03-22T06:35:54.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=33 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:54.551Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=33 type=ThermalControl waited=2.57ms deadline=2ms
+[2026-03-22T06:35:54.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=33 type=ThermalControl priority=1 wait=2.566ms
+[2026-03-22T06:35:54.551Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=33 type=ThermalControl wait=2.566ms
+[2026-03-22T06:35:54.600Z] [INFO ] [TELEMETRY      ] PKT seq=0169 sensor=Attitude val= 44.47 lat=0.00ms decode=0.136ms
+[2026-03-22T06:35:54.701Z] [INFO ] [TELEMETRY      ] PKT seq=0085 sensor=Thermal  val= 66.43 lat=0.00ms decode=0.143ms
+[2026-03-22T06:35:54.702Z] [INFO ] [TELEMETRY      ] PKT seq=0170 sensor=Attitude val= 45.23 lat=1.00ms decode=0.093ms
+[2026-03-22T06:35:54.702Z] [INFO ] [TELEMETRY      ] PKT seq=0034 sensor=Power    val= 73.92 lat=1.00ms decode=0.075ms
+[2026-03-22T06:35:54.803Z] [INFO ] [TELEMETRY      ] PKT seq=0171 sensor=Attitude val= 43.86 lat=0.00ms decode=0.068ms
+[2026-03-22T06:35:54.903Z] [INFO ] [TELEMETRY      ] PKT seq=0086 sensor=Thermal  val= 65.64 lat=0.00ms decode=0.055ms
+[2026-03-22T06:35:54.903Z] [INFO ] [TELEMETRY      ] PKT seq=0172 sensor=Attitude val= 43.13 lat=0.00ms decode=0.072ms
+[2026-03-22T06:35:55.005Z] [INFO ] [TELEMETRY      ] PKT seq=0173 sensor=Attitude val= 45.53 lat=0.00ms decode=0.143ms
+[2026-03-22T06:35:55.107Z] [INFO ] [TELEMETRY      ] PKT seq=0087 sensor=Thermal  val= 65.55 lat=0.00ms decode=0.214ms
+[2026-03-22T06:35:55.107Z] [INFO ] [TELEMETRY      ] PKT seq=0174 sensor=Attitude val= 46.35 lat=0.00ms decode=0.091ms
+[2026-03-22T06:35:55.211Z] [INFO ] [TELEMETRY      ] PKT seq=0175 sensor=Attitude val= 46.66 lat=0.00ms decode=0.127ms
+[2026-03-22T06:35:55.211Z] [INFO ] [TELEMETRY      ] PKT seq=0035 sensor=Power    val= 76.56 lat=0.00ms decode=0.048ms
+[2026-03-22T06:35:55.301Z] [INFO ] [TELEMETRY      ] PKT seq=0088 sensor=Thermal  val= 65.55 lat=0.00ms decode=0.061ms
+[2026-03-22T06:35:55.301Z] [INFO ] [TELEMETRY      ] PKT seq=0176 sensor=Attitude val= 46.26 lat=0.00ms decode=0.058ms
+[2026-03-22T06:35:55.401Z] [INFO ] [TELEMETRY      ] PKT seq=0177 sensor=Attitude val= 46.38 lat=0.00ms decode=0.063ms
+[2026-03-22T06:35:55.504Z] [INFO ] [TELEMETRY      ] PKT seq=0089 sensor=Thermal  val= 65.23 lat=0.00ms decode=0.174ms
+[2026-03-22T06:35:55.504Z] [INFO ] [TELEMETRY      ] PKT seq=0178 sensor=Attitude val= 45.40 lat=0.00ms decode=0.084ms
+[2026-03-22T06:35:55.548Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=34 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:55.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=35 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:35:55.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=36 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:35:55.550Z] [INFO ] [CMD_DISP       ] DISPATCHED id=34 type=ThermalControl priority=1 wait=1.279ms
+[2026-03-22T06:35:55.550Z] [INFO ] [CMD_DISP       ] DISPATCHED id=35 type=PowerManagement priority=2 wait=1.444ms
+[2026-03-22T06:35:55.550Z] [INFO ] [CMD_DISP       ] DISPATCHED id=36 type=AdjustAntenna priority=3 wait=1.453ms
+[2026-03-22T06:35:55.606Z] [INFO ] [TELEMETRY      ] PKT seq=0179 sensor=Attitude val= 46.59 lat=0.00ms decode=0.063ms
+[2026-03-22T06:35:55.708Z] [INFO ] [TELEMETRY      ] PKT seq=0090 sensor=Thermal  val= 63.65 lat=0.00ms decode=0.097ms
+[2026-03-22T06:35:55.708Z] [INFO ] [TELEMETRY      ] PKT seq=0180 sensor=Attitude val= 45.11 lat=0.00ms decode=0.082ms
+[2026-03-22T06:35:55.708Z] [INFO ] [TELEMETRY      ] PKT seq=0036 sensor=Power    val= 75.68 lat=0.00ms decode=0.045ms
+[2026-03-22T06:35:55.800Z] [INFO ] [TELEMETRY      ] PKT seq=0181 sensor=Attitude val= 45.26 lat=0.00ms decode=0.158ms
+[2026-03-22T06:35:55.903Z] [INFO ] [TELEMETRY      ] PKT seq=0091 sensor=Thermal  val= 64.38 lat=0.00ms decode=0.057ms
+[2026-03-22T06:35:55.903Z] [INFO ] [TELEMETRY      ] PKT seq=0182 sensor=Attitude val= 44.69 lat=0.00ms decode=0.045ms
+[2026-03-22T06:35:56.004Z] [INFO ] [TELEMETRY      ] PKT seq=0183 sensor=Attitude val= 44.96 lat=0.00ms decode=0.133ms
+[2026-03-22T06:35:56.106Z] [INFO ] [TELEMETRY      ] PKT seq=0092 sensor=Thermal  val= 66.50 lat=0.00ms decode=0.079ms
+[2026-03-22T06:35:56.106Z] [INFO ] [TELEMETRY      ] PKT seq=0184 sensor=Attitude val= 44.66 lat=0.00ms decode=0.030ms
+[2026-03-22T06:35:56.208Z] [INFO ] [TELEMETRY      ] PKT seq=0185 sensor=Attitude val= 46.42 lat=0.00ms decode=0.052ms
+[2026-03-22T06:35:56.208Z] [INFO ] [TELEMETRY      ] PKT seq=0037 sensor=Power    val= 77.38 lat=0.00ms decode=0.044ms
+[2026-03-22T06:35:56.300Z] [INFO ] [TELEMETRY      ] PKT seq=0093 sensor=Thermal  val= 66.10 lat=0.00ms decode=0.070ms
+[2026-03-22T06:35:56.300Z] [INFO ] [TELEMETRY      ] PKT seq=0186 sensor=Attitude val= 45.91 lat=0.00ms decode=0.030ms
+[2026-03-22T06:35:56.401Z] [INFO ] [TELEMETRY      ] PKT seq=0187 sensor=Attitude val= 44.68 lat=0.00ms decode=0.053ms
+[2026-03-22T06:35:56.503Z] [INFO ] [TELEMETRY      ] PKT seq=0094 sensor=Thermal  val= 63.52 lat=0.00ms decode=0.059ms
+[2026-03-22T06:35:56.503Z] [INFO ] [TELEMETRY      ] PKT seq=0188 sensor=Attitude val= 44.97 lat=0.00ms decode=0.036ms
+[2026-03-22T06:35:56.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=37 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:56.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=37 type=ThermalControl priority=1 wait=1.546ms
+[2026-03-22T06:35:56.606Z] [INFO ] [TELEMETRY      ] PKT seq=0189 sensor=Attitude val= 44.28 lat=0.00ms decode=0.048ms
+[2026-03-22T06:35:56.709Z] [INFO ] [TELEMETRY      ] PKT seq=0095 sensor=Thermal  val= 64.17 lat=0.00ms decode=0.173ms
+[2026-03-22T06:35:56.710Z] [INFO ] [TELEMETRY      ] PKT seq=0190 sensor=Attitude val= 43.52 lat=1.00ms decode=0.150ms
+[2026-03-22T06:35:56.710Z] [INFO ] [TELEMETRY      ] PKT seq=0038 sensor=Power    val= 75.90 lat=1.00ms decode=0.098ms
+[2026-03-22T06:35:56.801Z] [INFO ] [TELEMETRY      ] PKT seq=0191 sensor=Attitude val= 46.39 lat=0.00ms decode=0.174ms
+[2026-03-22T06:35:56.902Z] [INFO ] [TELEMETRY      ] PKT seq=0096 sensor=Thermal  val= 65.32 lat=0.00ms decode=0.108ms
+[2026-03-22T06:35:56.902Z] [INFO ] [TELEMETRY      ] PKT seq=0192 sensor=Attitude val= 45.76 lat=0.00ms decode=0.046ms
+[2026-03-22T06:35:57.004Z] [INFO ] [TELEMETRY      ] PKT seq=0193 sensor=Attitude val= 44.31 lat=0.00ms decode=0.057ms
+[2026-03-22T06:35:57.106Z] [INFO ] [TELEMETRY      ] PKT seq=0097 sensor=Thermal  val= 64.20 lat=0.00ms decode=0.075ms
+[2026-03-22T06:35:57.107Z] [INFO ] [TELEMETRY      ] PKT seq=0194 sensor=Attitude val= 46.28 lat=1.00ms decode=0.077ms
+[2026-03-22T06:35:57.208Z] [INFO ] [TELEMETRY      ] PKT seq=0195 sensor=Attitude val= 46.40 lat=0.00ms decode=0.082ms
+[2026-03-22T06:35:57.208Z] [INFO ] [TELEMETRY      ] PKT seq=0039 sensor=Power    val= 75.77 lat=0.00ms decode=0.040ms
+[2026-03-22T06:35:57.308Z] [INFO ] [TELEMETRY      ] PKT seq=0098 sensor=Thermal  val= 65.07 lat=0.00ms decode=0.093ms
+[2026-03-22T06:35:57.308Z] [INFO ] [TELEMETRY      ] PKT seq=0196 sensor=Attitude val= 43.09 lat=0.00ms decode=0.063ms
+[2026-03-22T06:35:57.411Z] [INFO ] [TELEMETRY      ] PKT seq=0197 sensor=Attitude val= 46.86 lat=0.00ms decode=0.277ms
+[2026-03-22T06:35:57.505Z] [INFO ] [TELEMETRY      ] PKT seq=0099 sensor=Thermal  val= 65.30 lat=0.00ms decode=0.089ms
+[2026-03-22T06:35:57.505Z] [INFO ] [TELEMETRY      ] PKT seq=0198 sensor=Attitude val= 46.26 lat=0.00ms decode=0.046ms
+[2026-03-22T06:35:57.550Z] [INFO ] [MONITOR        ] ══════════════ PERFORMANCE REPORT ══════════════
+[2026-03-22T06:35:57.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=38 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:57.550Z] [INFO ] [MONITOR        ] Elapsed: 20.0s
+[2026-03-22T06:35:57.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=39 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:35:57.550Z] [INFO ] [MONITOR        ] ── Telemetry ─────────────────────────────────
+[2026-03-22T06:35:57.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=40 type=DataDownlink priority=4 urgent=false
+[2026-03-22T06:35:57.550Z] [INFO ] [MONITOR        ]   Packets received:        339
+[2026-03-22T06:35:57.551Z] [INFO ] [MONITOR        ]   Packets missed/corrupt:  0
+[2026-03-22T06:35:57.551Z] [INFO ] [MONITOR        ]   Loss-of-contact events:  0
+[2026-03-22T06:35:57.551Z] [INFO ] [MONITOR        ]   Avg decode latency:      0.087 ms  (max 0.277 ms)
+[2026-03-22T06:35:57.551Z] [INFO ] [MONITOR        ]   Reception jitter (σ):    4.478 ms
+[2026-03-22T06:35:57.551Z] [INFO ] [MONITOR        ] ── Commands ──────────────────────────────────
+[2026-03-22T06:35:57.551Z] [INFO ] [MONITOR        ]   Dispatched:              37
+[2026-03-22T06:35:57.552Z] [INFO ] [MONITOR        ]   Rejected (interlock):    0
+[2026-03-22T06:35:57.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=38 type=ThermalControl priority=1 wait=1.537ms
+[2026-03-22T06:35:57.552Z] [INFO ] [MONITOR        ]   Missed deadlines:        15
+[2026-03-22T06:35:57.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=39 type=PowerManagement priority=2 wait=1.383ms
+[2026-03-22T06:35:57.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=40 type=DataDownlink priority=4 wait=1.359ms
+[2026-03-22T06:35:57.552Z] [INFO ] [MONITOR        ]   Avg dispatch latency:    0.080 ms
+[2026-03-22T06:35:57.552Z] [INFO ] [MONITOR        ]   Uplink jitter (σ):       499.899 ms
+[2026-03-22T06:35:57.552Z] [INFO ] [MONITOR        ] ── Faults ────────────────────────────────────
+[2026-03-22T06:35:57.552Z] [INFO ] [MONITOR        ]   Faults received:         0
+[2026-03-22T06:35:57.552Z] [INFO ] [MONITOR        ]   Faults resolved:         0
+[2026-03-22T06:35:57.552Z] [INFO ] [MONITOR        ]   Interlock activations:   0
+[2026-03-22T06:35:57.552Z] [INFO ] [MONITOR        ]   Critical ground alerts:  0
+[2026-03-22T06:35:57.552Z] [INFO ] [MONITOR        ]   Avg fault recovery:      0.000 ms  (max 0.000 ms)
+[2026-03-22T06:35:57.552Z] [INFO ] [MONITOR        ] ═════════════════════════════════════════════
+[2026-03-22T06:35:57.609Z] [INFO ] [TELEMETRY      ] PKT seq=0199 sensor=Attitude val= 45.76 lat=0.00ms decode=0.070ms
+[2026-03-22T06:35:57.701Z] [INFO ] [TELEMETRY      ] PKT seq=0100 sensor=Thermal  val= 65.26 lat=0.00ms decode=0.145ms
+[2026-03-22T06:35:57.702Z] [INFO ] [TELEMETRY      ] PKT seq=0200 sensor=Attitude val= 44.32 lat=0.00ms decode=0.082ms
+[2026-03-22T06:35:57.702Z] [INFO ] [TELEMETRY      ] PKT seq=0040 sensor=Power    val= 75.49 lat=0.00ms decode=0.083ms
+[2026-03-22T06:35:57.803Z] [INFO ] [TELEMETRY      ] PKT seq=0201 sensor=Attitude val= 45.09 lat=0.00ms decode=0.071ms
+[2026-03-22T06:35:57.904Z] [INFO ] [TELEMETRY      ] PKT seq=0101 sensor=Thermal  val= 65.86 lat=0.00ms decode=0.143ms
+[2026-03-22T06:35:57.905Z] [INFO ] [TELEMETRY      ] PKT seq=0202 sensor=Attitude val= 44.06 lat=0.00ms decode=0.078ms
+[2026-03-22T06:35:58.006Z] [INFO ] [TELEMETRY      ] PKT seq=0203 sensor=Attitude val= 45.24 lat=0.00ms decode=0.136ms
+[2026-03-22T06:35:58.108Z] [INFO ] [TELEMETRY      ] PKT seq=0102 sensor=Thermal  val= 65.31 lat=0.00ms decode=0.073ms
+[2026-03-22T06:35:58.108Z] [INFO ] [TELEMETRY      ] PKT seq=0204 sensor=Attitude val= 46.49 lat=0.00ms decode=0.054ms
+[2026-03-22T06:35:58.201Z] [INFO ] [TELEMETRY      ] PKT seq=0205 sensor=Attitude val= 43.92 lat=0.00ms decode=0.135ms
+[2026-03-22T06:35:58.202Z] [INFO ] [TELEMETRY      ] PKT seq=0041 sensor=Power    val= 75.76 lat=0.00ms decode=0.081ms
+[2026-03-22T06:35:58.303Z] [INFO ] [TELEMETRY      ] PKT seq=0103 sensor=Thermal  val= 64.55 lat=0.00ms decode=0.132ms
+[2026-03-22T06:35:58.303Z] [INFO ] [TELEMETRY      ] PKT seq=0206 sensor=Attitude val= 46.63 lat=0.00ms decode=0.073ms
+[2026-03-22T06:35:58.403Z] [INFO ] [TELEMETRY      ] PKT seq=0207 sensor=Attitude val= 44.46 lat=0.00ms decode=0.063ms
+[2026-03-22T06:35:58.506Z] [INFO ] [TELEMETRY      ] PKT seq=0104 sensor=Thermal  val= 64.28 lat=0.00ms decode=0.100ms
+[2026-03-22T06:35:58.507Z] [INFO ] [TELEMETRY      ] PKT seq=0208 sensor=Attitude val= 46.12 lat=0.00ms decode=0.064ms
+[2026-03-22T06:35:58.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=41 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:58.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=42 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:35:58.553Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=41 type=ThermalControl waited=2.63ms deadline=2ms
+[2026-03-22T06:35:58.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=41 type=ThermalControl priority=1 wait=2.625ms
+[2026-03-22T06:35:58.554Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=41 type=ThermalControl wait=2.625ms
+[2026-03-22T06:35:58.554Z] [INFO ] [CMD_DISP       ] DISPATCHED id=42 type=AdjustAntenna priority=3 wait=3.294ms
+[2026-03-22T06:35:58.609Z] [INFO ] [TELEMETRY      ] PKT seq=0209 sensor=Attitude val= 46.58 lat=0.00ms decode=0.080ms
+[2026-03-22T06:35:58.700Z] [INFO ] [TELEMETRY      ] PKT seq=0105 sensor=Thermal  val= 66.35 lat=0.00ms decode=0.134ms
+[2026-03-22T06:35:58.701Z] [INFO ] [TELEMETRY      ] PKT seq=0210 sensor=Attitude val= 46.50 lat=0.00ms decode=0.079ms
+[2026-03-22T06:35:58.701Z] [INFO ] [TELEMETRY      ] PKT seq=0042 sensor=Power    val= 75.33 lat=0.00ms decode=0.080ms
+[2026-03-22T06:35:58.804Z] [INFO ] [TELEMETRY      ] PKT seq=0211 sensor=Attitude val= 43.99 lat=0.00ms decode=0.140ms
+[2026-03-22T06:35:58.904Z] [INFO ] [TELEMETRY      ] PKT seq=0106 sensor=Thermal  val= 65.17 lat=0.00ms decode=0.049ms
+[2026-03-22T06:35:58.905Z] [INFO ] [TELEMETRY      ] PKT seq=0212 sensor=Attitude val= 44.69 lat=0.00ms decode=0.033ms
+[2026-03-22T06:35:59.007Z] [INFO ] [TELEMETRY      ] PKT seq=0213 sensor=Attitude val= 45.36 lat=0.00ms decode=0.161ms
+[2026-03-22T06:35:59.109Z] [INFO ] [TELEMETRY      ] PKT seq=0107 sensor=Thermal  val= 64.47 lat=0.00ms decode=0.142ms
+[2026-03-22T06:35:59.109Z] [INFO ] [TELEMETRY      ] PKT seq=0214 sensor=Attitude val= 44.61 lat=0.00ms decode=0.079ms
+[2026-03-22T06:35:59.202Z] [INFO ] [TELEMETRY      ] PKT seq=0215 sensor=Attitude val= 45.35 lat=0.00ms decode=0.134ms
+[2026-03-22T06:35:59.203Z] [INFO ] [TELEMETRY      ] PKT seq=0043 sensor=Power    val= 74.29 lat=0.00ms decode=0.143ms
+[2026-03-22T06:35:59.306Z] [INFO ] [TELEMETRY      ] PKT seq=0108 sensor=Thermal  val= 64.02 lat=0.00ms decode=0.136ms
+[2026-03-22T06:35:59.307Z] [INFO ] [TELEMETRY      ] PKT seq=0216 sensor=Attitude val= 43.55 lat=0.00ms decode=0.118ms
+[2026-03-22T06:35:59.409Z] [INFO ] [TELEMETRY      ] PKT seq=0217 sensor=Attitude val= 43.90 lat=0.00ms decode=0.097ms
+[2026-03-22T06:35:59.501Z] [INFO ] [TELEMETRY      ] PKT seq=0109 sensor=Thermal  val= 64.66 lat=0.00ms decode=0.144ms
+[2026-03-22T06:35:59.502Z] [INFO ] [TELEMETRY      ] PKT seq=0218 sensor=Attitude val= 44.85 lat=0.00ms decode=0.114ms
+[2026-03-22T06:35:59.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=43 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:35:59.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=44 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:35:59.551Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=43 type=ThermalControl waited=2.07ms deadline=2ms
+[2026-03-22T06:35:59.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=43 type=ThermalControl priority=1 wait=2.067ms
+[2026-03-22T06:35:59.552Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=43 type=ThermalControl wait=2.067ms
+[2026-03-22T06:35:59.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=44 type=PowerManagement priority=2 wait=2.043ms
+[2026-03-22T06:35:59.606Z] [INFO ] [TELEMETRY      ] PKT seq=0219 sensor=Attitude val= 46.59 lat=0.00ms decode=0.157ms
+[2026-03-22T06:35:59.706Z] [INFO ] [TELEMETRY      ] PKT seq=0110 sensor=Thermal  val= 65.98 lat=0.00ms decode=0.132ms
+[2026-03-22T06:35:59.707Z] [INFO ] [TELEMETRY      ] PKT seq=0220 sensor=Attitude val= 45.68 lat=1.00ms decode=0.092ms
+[2026-03-22T06:35:59.707Z] [INFO ] [TELEMETRY      ] PKT seq=0044 sensor=Power    val= 72.82 lat=1.00ms decode=0.073ms
+[2026-03-22T06:35:59.808Z] [INFO ] [TELEMETRY      ] PKT seq=0221 sensor=Attitude val= 44.20 lat=0.00ms decode=0.093ms
+[2026-03-22T06:35:59.910Z] [INFO ] [TELEMETRY      ] PKT seq=0111 sensor=Thermal  val= 65.95 lat=0.00ms decode=0.147ms
+[2026-03-22T06:35:59.911Z] [INFO ] [TELEMETRY      ] PKT seq=0222 sensor=Attitude val= 44.66 lat=0.00ms decode=0.081ms
+[2026-03-22T06:36:00.001Z] [INFO ] [TELEMETRY      ] PKT seq=0223 sensor=Attitude val= 44.43 lat=0.00ms decode=0.190ms
+[2026-03-22T06:36:00.104Z] [INFO ] [TELEMETRY      ] PKT seq=0112 sensor=Thermal  val= 66.02 lat=0.00ms decode=0.143ms
+[2026-03-22T06:36:00.105Z] [INFO ] [TELEMETRY      ] PKT seq=0224 sensor=Attitude val= 46.36 lat=0.00ms decode=0.114ms
+[2026-03-22T06:36:00.204Z] [INFO ] [TELEMETRY      ] PKT seq=0225 sensor=Attitude val= 43.19 lat=0.00ms decode=0.069ms
+[2026-03-22T06:36:00.205Z] [INFO ] [TELEMETRY      ] PKT seq=0045 sensor=Power    val= 73.19 lat=0.00ms decode=0.060ms
+[2026-03-22T06:36:00.305Z] [INFO ] [TELEMETRY      ] PKT seq=0113 sensor=Thermal  val= 66.02 lat=0.00ms decode=0.139ms
+[2026-03-22T06:36:00.306Z] [INFO ] [TELEMETRY      ] PKT seq=0226 sensor=Attitude val= 44.30 lat=1.00ms decode=0.054ms
+[2026-03-22T06:36:00.408Z] [INFO ] [TELEMETRY      ] PKT seq=0227 sensor=Attitude val= 43.15 lat=0.00ms decode=0.076ms
+[2026-03-22T06:36:00.511Z] [INFO ] [TELEMETRY      ] PKT seq=0114 sensor=Thermal  val= 64.76 lat=0.00ms decode=0.091ms
+[2026-03-22T06:36:00.512Z] [INFO ] [TELEMETRY      ] PKT seq=0228 sensor=Attitude val= 45.21 lat=0.00ms decode=0.052ms
+[2026-03-22T06:36:00.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=45 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:00.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=45 type=ThermalControl priority=1 wait=0.501ms
+[2026-03-22T06:36:00.602Z] [INFO ] [TELEMETRY      ] PKT seq=0229 sensor=Attitude val= 45.86 lat=0.00ms decode=0.065ms
+[2026-03-22T06:36:00.705Z] [INFO ] [TELEMETRY      ] PKT seq=0115 sensor=Thermal  val= 65.69 lat=0.00ms decode=0.113ms
+[2026-03-22T06:36:00.705Z] [INFO ] [TELEMETRY      ] PKT seq=0230 sensor=Attitude val= 43.15 lat=0.00ms decode=0.027ms
+[2026-03-22T06:36:00.705Z] [INFO ] [TELEMETRY      ] PKT seq=0046 sensor=Power    val= 73.48 lat=0.00ms decode=0.021ms
+[2026-03-22T06:36:00.807Z] [INFO ] [TELEMETRY      ] PKT seq=0231 sensor=Attitude val= 43.74 lat=0.00ms decode=0.055ms
+[2026-03-22T06:36:00.908Z] [INFO ] [TELEMETRY      ] PKT seq=0116 sensor=Thermal  val= 65.19 lat=0.00ms decode=0.043ms
+[2026-03-22T06:36:00.908Z] [INFO ] [TELEMETRY      ] PKT seq=0232 sensor=Attitude val= 46.48 lat=0.00ms decode=0.019ms
+[2026-03-22T06:36:01.001Z] [INFO ] [TELEMETRY      ] PKT seq=0233 sensor=Attitude val= 43.02 lat=0.00ms decode=0.106ms
+[2026-03-22T06:36:01.103Z] [INFO ] [TELEMETRY      ] PKT seq=0117 sensor=Thermal  val= 64.72 lat=0.00ms decode=0.143ms
+[2026-03-22T06:36:01.103Z] [INFO ] [TELEMETRY      ] PKT seq=0234 sensor=Attitude val= 43.39 lat=0.00ms decode=0.085ms
+[2026-03-22T06:36:01.205Z] [INFO ] [TELEMETRY      ] PKT seq=0235 sensor=Attitude val= 43.08 lat=0.00ms decode=0.147ms
+[2026-03-22T06:36:01.206Z] [INFO ] [TELEMETRY      ] PKT seq=0047 sensor=Power    val= 72.76 lat=0.00ms decode=0.083ms
+[2026-03-22T06:36:01.305Z] [INFO ] [TELEMETRY      ] PKT seq=0118 sensor=Thermal  val= 64.13 lat=0.00ms decode=0.134ms
+[2026-03-22T06:36:01.306Z] [INFO ] [TELEMETRY      ] PKT seq=0236 sensor=Attitude val= 46.44 lat=0.00ms decode=0.110ms
+[2026-03-22T06:36:01.407Z] [INFO ] [TELEMETRY      ] PKT seq=0237 sensor=Attitude val= 45.98 lat=0.00ms decode=0.177ms
+[2026-03-22T06:36:01.508Z] [INFO ] [TELEMETRY      ] PKT seq=0119 sensor=Thermal  val= 63.53 lat=0.00ms decode=0.141ms
+[2026-03-22T06:36:01.508Z] [INFO ] [TELEMETRY      ] PKT seq=0238 sensor=Attitude val= 45.91 lat=0.00ms decode=0.078ms
+[2026-03-22T06:36:01.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=46 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:01.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=47 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:36:01.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=48 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:36:01.553Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=46 type=ThermalControl waited=2.52ms deadline=2ms
+[2026-03-22T06:36:01.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=46 type=ThermalControl priority=1 wait=2.516ms
+[2026-03-22T06:36:01.553Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=46 type=ThermalControl wait=2.516ms
+[2026-03-22T06:36:01.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=47 type=PowerManagement priority=2 wait=2.663ms
+[2026-03-22T06:36:01.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=48 type=AdjustAntenna priority=3 wait=2.651ms
+[2026-03-22T06:36:01.609Z] [INFO ] [TELEMETRY      ] PKT seq=0239 sensor=Attitude val= 43.98 lat=0.00ms decode=0.154ms
+[2026-03-22T06:36:01.700Z] [INFO ] [TELEMETRY      ] PKT seq=0120 sensor=Thermal  val= 66.10 lat=0.00ms decode=0.145ms
+[2026-03-22T06:36:01.701Z] [INFO ] [TELEMETRY      ] PKT seq=0240 sensor=Attitude val= 43.90 lat=0.00ms decode=0.074ms
+[2026-03-22T06:36:01.701Z] [INFO ] [TELEMETRY      ] PKT seq=0048 sensor=Power    val= 74.13 lat=1.00ms decode=0.079ms
+[2026-03-22T06:36:01.803Z] [INFO ] [TELEMETRY      ] PKT seq=0241 sensor=Attitude val= 45.81 lat=0.00ms decode=0.064ms
+[2026-03-22T06:36:01.903Z] [INFO ] [TELEMETRY      ] PKT seq=0121 sensor=Thermal  val= 63.55 lat=0.00ms decode=0.060ms
+[2026-03-22T06:36:01.904Z] [INFO ] [TELEMETRY      ] PKT seq=0242 sensor=Attitude val= 43.84 lat=0.00ms decode=0.026ms
+[2026-03-22T06:36:02.006Z] [INFO ] [TELEMETRY      ] PKT seq=0243 sensor=Attitude val= 43.37 lat=0.00ms decode=0.143ms
+[2026-03-22T06:36:02.109Z] [INFO ] [TELEMETRY      ] PKT seq=0122 sensor=Thermal  val= 66.37 lat=0.00ms decode=0.154ms
+[2026-03-22T06:36:02.110Z] [INFO ] [TELEMETRY      ] PKT seq=0244 sensor=Attitude val= 43.25 lat=0.00ms decode=0.096ms
+[2026-03-22T06:36:02.201Z] [INFO ] [TELEMETRY      ] PKT seq=0245 sensor=Attitude val= 44.52 lat=0.00ms decode=0.136ms
+[2026-03-22T06:36:02.202Z] [INFO ] [TELEMETRY      ] PKT seq=0049 sensor=Power    val= 75.55 lat=0.00ms decode=0.091ms
+[2026-03-22T06:36:02.301Z] [INFO ] [TELEMETRY      ] PKT seq=0123 sensor=Thermal  val= 64.25 lat=0.00ms decode=0.133ms
+[2026-03-22T06:36:02.302Z] [INFO ] [TELEMETRY      ] PKT seq=0246 sensor=Attitude val= 43.32 lat=1.00ms decode=0.088ms
+[2026-03-22T06:36:02.401Z] [INFO ] [TELEMETRY      ] PKT seq=0247 sensor=Attitude val= 45.69 lat=0.00ms decode=0.129ms
+[2026-03-22T06:36:02.505Z] [INFO ] [TELEMETRY      ] PKT seq=0124 sensor=Thermal  val= 64.51 lat=0.00ms decode=0.091ms
+[2026-03-22T06:36:02.505Z] [INFO ] [TELEMETRY      ] PKT seq=0248 sensor=Attitude val= 44.17 lat=0.00ms decode=0.054ms
+[2026-03-22T06:36:02.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=49 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:02.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=50 type=DataDownlink priority=4 urgent=false
+[2026-03-22T06:36:02.551Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=49 type=ThermalControl waited=2.34ms deadline=2ms
+[2026-03-22T06:36:02.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=49 type=ThermalControl priority=1 wait=2.340ms
+[2026-03-22T06:36:02.552Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=49 type=ThermalControl wait=2.340ms
+[2026-03-22T06:36:02.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=50 type=DataDownlink priority=4 wait=2.259ms
+[2026-03-22T06:36:02.605Z] [INFO ] [TELEMETRY      ] PKT seq=0249 sensor=Attitude val= 43.53 lat=0.00ms decode=0.059ms
+[2026-03-22T06:36:02.705Z] [INFO ] [TELEMETRY      ] PKT seq=0125 sensor=Thermal  val= 63.58 lat=0.00ms decode=0.192ms
+[2026-03-22T06:36:02.705Z] [INFO ] [TELEMETRY      ] PKT seq=0250 sensor=Attitude val= 43.53 lat=1.00ms decode=0.084ms
+[2026-03-22T06:36:02.706Z] [INFO ] [TELEMETRY      ] PKT seq=0050 sensor=Power    val= 73.37 lat=1.00ms decode=0.072ms
+[2026-03-22T06:36:02.807Z] [INFO ] [TELEMETRY      ] PKT seq=0251 sensor=Attitude val= 45.32 lat=0.00ms decode=0.082ms
+[2026-03-22T06:36:02.909Z] [INFO ] [TELEMETRY      ] PKT seq=0126 sensor=Thermal  val= 65.07 lat=0.00ms decode=0.061ms
+[2026-03-22T06:36:02.909Z] [INFO ] [TELEMETRY      ] PKT seq=0252 sensor=Attitude val= 46.71 lat=0.00ms decode=0.025ms
+[2026-03-22T06:36:03.000Z] [INFO ] [TELEMETRY      ] PKT seq=0253 sensor=Attitude val= 43.08 lat=0.00ms decode=0.144ms
+[2026-03-22T06:36:03.104Z] [INFO ] [TELEMETRY      ] PKT seq=0127 sensor=Thermal  val= 64.54 lat=0.00ms decode=0.102ms
+[2026-03-22T06:36:03.105Z] [INFO ] [TELEMETRY      ] PKT seq=0254 sensor=Attitude val= 45.73 lat=0.00ms decode=0.081ms
+[2026-03-22T06:36:03.205Z] [INFO ] [TELEMETRY      ] PKT seq=0255 sensor=Attitude val= 46.07 lat=0.00ms decode=0.068ms
+[2026-03-22T06:36:03.205Z] [INFO ] [TELEMETRY      ] PKT seq=0051 sensor=Power    val= 73.63 lat=0.00ms decode=0.063ms
+[2026-03-22T06:36:03.307Z] [INFO ] [TELEMETRY      ] PKT seq=0128 sensor=Thermal  val= 64.01 lat=0.00ms decode=0.143ms
+[2026-03-22T06:36:03.308Z] [INFO ] [TELEMETRY      ] PKT seq=0256 sensor=Attitude val= 45.19 lat=1.00ms decode=0.141ms
+[2026-03-22T06:36:03.409Z] [INFO ] [TELEMETRY      ] PKT seq=0257 sensor=Attitude val= 45.94 lat=0.00ms decode=0.126ms
+[2026-03-22T06:36:03.500Z] [INFO ] [TELEMETRY      ] PKT seq=0129 sensor=Thermal  val= 63.87 lat=0.00ms decode=0.092ms
+[2026-03-22T06:36:03.500Z] [INFO ] [TELEMETRY      ] PKT seq=0258 sensor=Attitude val= 45.89 lat=0.00ms decode=0.058ms
+[2026-03-22T06:36:03.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=51 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:03.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=52 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:36:03.551Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=51 type=ThermalControl waited=2.44ms deadline=2ms
+[2026-03-22T06:36:03.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=51 type=ThermalControl priority=1 wait=2.437ms
+[2026-03-22T06:36:03.551Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=51 type=ThermalControl wait=2.437ms
+[2026-03-22T06:36:03.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=52 type=PowerManagement priority=2 wait=2.532ms
+[2026-03-22T06:36:03.601Z] [INFO ] [TELEMETRY      ] PKT seq=0259 sensor=Attitude val= 44.85 lat=0.00ms decode=0.127ms
+[2026-03-22T06:36:03.701Z] [INFO ] [TELEMETRY      ] PKT seq=0130 sensor=Thermal  val= 65.08 lat=0.00ms decode=0.153ms
+[2026-03-22T06:36:03.701Z] [INFO ] [TELEMETRY      ] PKT seq=0260 sensor=Attitude val= 44.22 lat=0.00ms decode=0.080ms
+[2026-03-22T06:36:03.702Z] [INFO ] [TELEMETRY      ] PKT seq=0052 sensor=Power    val= 77.33 lat=1.00ms decode=0.072ms
+[2026-03-22T06:36:03.805Z] [INFO ] [TELEMETRY      ] PKT seq=0261 sensor=Attitude val= 44.76 lat=0.00ms decode=0.135ms
+[2026-03-22T06:36:03.906Z] [INFO ] [TELEMETRY      ] PKT seq=0131 sensor=Thermal  val= 64.83 lat=0.00ms decode=0.147ms
+[2026-03-22T06:36:03.906Z] [INFO ] [TELEMETRY      ] PKT seq=0262 sensor=Attitude val= 44.49 lat=0.00ms decode=0.084ms
+[2026-03-22T06:36:04.009Z] [INFO ] [TELEMETRY      ] PKT seq=0263 sensor=Attitude val= 44.29 lat=0.00ms decode=0.151ms
+[2026-03-22T06:36:04.100Z] [INFO ] [TELEMETRY      ] PKT seq=0132 sensor=Thermal  val= 64.95 lat=0.00ms decode=0.106ms
+[2026-03-22T06:36:04.101Z] [INFO ] [TELEMETRY      ] PKT seq=0264 sensor=Attitude val= 44.37 lat=0.00ms decode=0.059ms
+[2026-03-22T06:36:04.201Z] [INFO ] [TELEMETRY      ] PKT seq=0265 sensor=Attitude val= 43.17 lat=0.00ms decode=0.077ms
+[2026-03-22T06:36:04.201Z] [INFO ] [TELEMETRY      ] PKT seq=0053 sensor=Power    val= 76.92 lat=0.00ms decode=0.035ms
+[2026-03-22T06:36:04.305Z] [INFO ] [TELEMETRY      ] PKT seq=0133 sensor=Thermal  val= 64.16 lat=0.00ms decode=0.168ms
+[2026-03-22T06:36:04.305Z] [INFO ] [TELEMETRY      ] PKT seq=0266 sensor=Attitude val= 44.38 lat=0.00ms decode=0.074ms
+[2026-03-22T06:36:04.410Z] [INFO ] [TELEMETRY      ] PKT seq=0267 sensor=Attitude val= 46.59 lat=0.00ms decode=0.077ms
+[2026-03-22T06:36:04.504Z] [INFO ] [TELEMETRY      ] PKT seq=0134 sensor=Thermal  val= 65.20 lat=0.00ms decode=0.073ms
+[2026-03-22T06:36:04.504Z] [INFO ] [TELEMETRY      ] PKT seq=0268 sensor=Attitude val= 45.18 lat=0.00ms decode=0.020ms
+[2026-03-22T06:36:04.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=53 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:04.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=54 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:36:04.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=53 type=ThermalControl priority=1 wait=1.554ms
+[2026-03-22T06:36:04.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=54 type=AdjustAntenna priority=3 wait=1.558ms
+[2026-03-22T06:36:04.607Z] [INFO ] [TELEMETRY      ] PKT seq=0269 sensor=Attitude val= 44.09 lat=0.00ms decode=0.131ms
+[2026-03-22T06:36:04.706Z] [INFO ] [TELEMETRY      ] PKT seq=0135 sensor=Thermal  val= 63.73 lat=0.00ms decode=0.145ms
+[2026-03-22T06:36:04.707Z] [INFO ] [TELEMETRY      ] PKT seq=0270 sensor=Attitude val= 45.57 lat=0.00ms decode=0.086ms
+[2026-03-22T06:36:04.708Z] [INFO ] [TELEMETRY      ] PKT seq=0054 sensor=Power    val= 73.19 lat=1.00ms decode=0.143ms
+[2026-03-22T06:36:04.809Z] [INFO ] [TELEMETRY      ] PKT seq=0271 sensor=Attitude val= 45.47 lat=0.00ms decode=0.104ms
+[2026-03-22T06:36:04.900Z] [INFO ] [TELEMETRY      ] PKT seq=0136 sensor=Thermal  val= 64.13 lat=0.00ms decode=0.075ms
+[2026-03-22T06:36:04.900Z] [INFO ] [TELEMETRY      ] PKT seq=0272 sensor=Attitude val= 44.61 lat=0.00ms decode=0.045ms
+[2026-03-22T06:36:05.003Z] [INFO ] [TELEMETRY      ] PKT seq=0273 sensor=Attitude val= 44.36 lat=0.00ms decode=0.130ms
+[2026-03-22T06:36:05.104Z] [INFO ] [TELEMETRY      ] PKT seq=0137 sensor=Thermal  val= 64.93 lat=0.00ms decode=0.181ms
+[2026-03-22T06:36:05.104Z] [INFO ] [TELEMETRY      ] PKT seq=0274 sensor=Attitude val= 46.36 lat=0.00ms decode=0.051ms
+[2026-03-22T06:36:05.207Z] [INFO ] [TELEMETRY      ] PKT seq=0275 sensor=Attitude val= 46.08 lat=0.00ms decode=0.145ms
+[2026-03-22T06:36:05.207Z] [INFO ] [TELEMETRY      ] PKT seq=0055 sensor=Power    val= 77.16 lat=0.00ms decode=0.101ms
+[2026-03-22T06:36:05.310Z] [INFO ] [TELEMETRY      ] PKT seq=0138 sensor=Thermal  val= 64.10 lat=0.00ms decode=0.127ms
+[2026-03-22T06:36:05.311Z] [INFO ] [TELEMETRY      ] PKT seq=0276 sensor=Attitude val= 43.97 lat=0.00ms decode=0.078ms
+[2026-03-22T06:36:05.400Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Attitude drift=-10.45ms
+[2026-03-22T06:36:05.400Z] [INFO ] [TELEMETRY      ] PKT seq=0277 sensor=Attitude val= 45.74 lat=0.00ms decode=0.047ms
+[2026-03-22T06:36:05.503Z] [INFO ] [TELEMETRY      ] PKT seq=0139 sensor=Thermal  val= 65.90 lat=0.00ms decode=0.141ms
+[2026-03-22T06:36:05.504Z] [INFO ] [TELEMETRY      ] PKT seq=0278 sensor=Attitude val= 46.54 lat=0.00ms decode=0.081ms
+[2026-03-22T06:36:05.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=55 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:05.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=56 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:36:05.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=55 type=ThermalControl priority=1 wait=1.931ms
+[2026-03-22T06:36:05.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=56 type=PowerManagement priority=2 wait=1.699ms
+[2026-03-22T06:36:05.608Z] [INFO ] [TELEMETRY      ] PKT seq=0279 sensor=Attitude val= 43.13 lat=0.00ms decode=0.068ms
+[2026-03-22T06:36:05.711Z] [INFO ] [TELEMETRY      ] PKT seq=0140 sensor=Thermal  val= 63.96 lat=0.00ms decode=0.055ms
+[2026-03-22T06:36:05.711Z] [INFO ] [TELEMETRY      ] PKT seq=0280 sensor=Attitude val= 44.83 lat=0.00ms decode=0.036ms
+[2026-03-22T06:36:05.711Z] [INFO ] [TELEMETRY      ] PKT seq=0056 sensor=Power    val= 75.86 lat=0.00ms decode=0.019ms
+[2026-03-22T06:36:05.801Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Attitude drift=-10.27ms
+[2026-03-22T06:36:05.801Z] [INFO ] [TELEMETRY      ] PKT seq=0281 sensor=Attitude val= 44.72 lat=0.00ms decode=0.053ms
+[2026-03-22T06:36:05.903Z] [INFO ] [TELEMETRY      ] PKT seq=0141 sensor=Thermal  val= 65.01 lat=0.00ms decode=0.061ms
+[2026-03-22T06:36:05.903Z] [INFO ] [TELEMETRY      ] PKT seq=0282 sensor=Attitude val= 44.03 lat=0.00ms decode=0.030ms
+[2026-03-22T06:36:06.005Z] [INFO ] [TELEMETRY      ] PKT seq=0283 sensor=Attitude val= 46.13 lat=0.00ms decode=0.093ms
+[2026-03-22T06:36:06.109Z] [INFO ] [TELEMETRY      ] PKT seq=0142 sensor=Thermal  val= 64.17 lat=0.00ms decode=0.134ms
+[2026-03-22T06:36:06.110Z] [INFO ] [TELEMETRY      ] PKT seq=0284 sensor=Attitude val= 43.30 lat=0.00ms decode=0.085ms
+[2026-03-22T06:36:06.201Z] [INFO ] [TELEMETRY      ] PKT seq=0285 sensor=Attitude val= 46.40 lat=0.00ms decode=0.102ms
+[2026-03-22T06:36:06.201Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Power drift=-10.06ms
+[2026-03-22T06:36:06.201Z] [INFO ] [TELEMETRY      ] PKT seq=0057 sensor=Power    val= 73.86 lat=0.00ms decode=0.059ms
+[2026-03-22T06:36:06.306Z] [INFO ] [TELEMETRY      ] PKT seq=0143 sensor=Thermal  val= 64.90 lat=0.00ms decode=0.130ms
+[2026-03-22T06:36:06.307Z] [INFO ] [TELEMETRY      ] PKT seq=0286 sensor=Attitude val= 46.10 lat=0.00ms decode=0.078ms
+[2026-03-22T06:36:06.406Z] [INFO ] [TELEMETRY      ] PKT seq=0287 sensor=Attitude val= 43.02 lat=0.00ms decode=0.099ms
+[2026-03-22T06:36:06.510Z] [INFO ] [TELEMETRY      ] PKT seq=0144 sensor=Thermal  val= 64.05 lat=0.00ms decode=0.142ms
+[2026-03-22T06:36:06.511Z] [INFO ] [TELEMETRY      ] PKT seq=0288 sensor=Attitude val= 46.85 lat=0.00ms decode=0.078ms
+[2026-03-22T06:36:06.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=57 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:06.552Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=57 type=ThermalControl waited=2.32ms deadline=2ms
+[2026-03-22T06:36:06.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=57 type=ThermalControl priority=1 wait=2.324ms
+[2026-03-22T06:36:06.552Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=57 type=ThermalControl wait=2.324ms
+[2026-03-22T06:36:06.611Z] [INFO ] [TELEMETRY      ] PKT seq=0289 sensor=Attitude val= 46.35 lat=0.00ms decode=0.173ms
+[2026-03-22T06:36:06.702Z] [INFO ] [TELEMETRY      ] PKT seq=0145 sensor=Thermal  val= 65.65 lat=0.00ms decode=0.067ms
+[2026-03-22T06:36:06.702Z] [INFO ] [TELEMETRY      ] PKT seq=0290 sensor=Attitude val= 44.39 lat=0.00ms decode=0.033ms
+[2026-03-22T06:36:06.702Z] [INFO ] [TELEMETRY      ] PKT seq=0058 sensor=Power    val= 76.02 lat=0.00ms decode=0.023ms
+[2026-03-22T06:36:06.803Z] [INFO ] [TELEMETRY      ] PKT seq=0291 sensor=Attitude val= 44.39 lat=0.00ms decode=0.141ms
+[2026-03-22T06:36:06.906Z] [INFO ] [TELEMETRY      ] PKT seq=0146 sensor=Thermal  val= 64.26 lat=0.00ms decode=0.130ms
+[2026-03-22T06:36:06.906Z] [INFO ] [TELEMETRY      ] PKT seq=0292 sensor=Attitude val= 43.88 lat=0.00ms decode=0.081ms
+[2026-03-22T06:36:07.007Z] [INFO ] [TELEMETRY      ] PKT seq=0293 sensor=Attitude val= 46.55 lat=0.00ms decode=0.067ms
+[2026-03-22T06:36:07.109Z] [INFO ] [TELEMETRY      ] PKT seq=0147 sensor=Thermal  val= 65.53 lat=0.00ms decode=0.147ms
+[2026-03-22T06:36:07.110Z] [INFO ] [TELEMETRY      ] PKT seq=0294 sensor=Attitude val= 46.35 lat=0.00ms decode=0.110ms
+[2026-03-22T06:36:07.212Z] [INFO ] [TELEMETRY      ] PKT seq=0295 sensor=Attitude val= 43.88 lat=0.00ms decode=0.104ms
+[2026-03-22T06:36:07.212Z] [INFO ] [TELEMETRY      ] PKT seq=0059 sensor=Power    val= 75.78 lat=0.00ms decode=0.052ms
+[2026-03-22T06:36:07.303Z] [INFO ] [TELEMETRY      ] PKT seq=0148 sensor=Thermal  val= 65.19 lat=0.00ms decode=0.097ms
+[2026-03-22T06:36:07.303Z] [INFO ] [TELEMETRY      ] PKT seq=0296 sensor=Attitude val= 46.08 lat=0.00ms decode=0.059ms
+[2026-03-22T06:36:07.406Z] [INFO ] [TELEMETRY      ] PKT seq=0297 sensor=Attitude val= 45.12 lat=0.00ms decode=0.129ms
+[2026-03-22T06:36:07.510Z] [INFO ] [TELEMETRY      ] PKT seq=0149 sensor=Thermal  val= 63.54 lat=0.00ms decode=0.092ms
+[2026-03-22T06:36:07.510Z] [INFO ] [TELEMETRY      ] PKT seq=0298 sensor=Attitude val= 46.29 lat=0.00ms decode=0.084ms
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ] ══════════════ PERFORMANCE REPORT ══════════════
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ] Elapsed: 30.0s
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ] ── Telemetry ─────────────────────────────────
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Packets received:        509
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Packets missed/corrupt:  0
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Loss-of-contact events:  0
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Avg decode latency:      0.090 ms  (max 0.277 ms)
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Reception jitter (σ):    4.514 ms
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ] ── Commands ──────────────────────────────────
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Dispatched:              57
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Rejected (interlock):    0
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Missed deadlines:        21
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Avg dispatch latency:    0.081 ms
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Uplink jitter (σ):       499.941 ms
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ] ── Faults ────────────────────────────────────
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Faults received:         0
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Faults resolved:         0
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Interlock activations:   0
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Critical ground alerts:  0
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ]   Avg fault recovery:      0.000 ms  (max 0.000 ms)
+[2026-03-22T06:36:07.550Z] [INFO ] [MONITOR        ] ═════════════════════════════════════════════
+[2026-03-22T06:36:07.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=58 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:07.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=59 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:36:07.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=60 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:36:07.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=61 type=DataDownlink priority=4 urgent=false
+[2026-03-22T06:36:07.552Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=58 type=ThermalControl waited=2.55ms deadline=2ms
+[2026-03-22T06:36:07.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=58 type=ThermalControl priority=1 wait=2.545ms
+[2026-03-22T06:36:07.552Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=58 type=ThermalControl wait=2.545ms
+[2026-03-22T06:36:07.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=59 type=PowerManagement priority=2 wait=1.398ms
+[2026-03-22T06:36:07.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=60 type=AdjustAntenna priority=3 wait=1.331ms
+[2026-03-22T06:36:07.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=61 type=DataDownlink priority=4 wait=1.326ms
+[2026-03-22T06:36:07.601Z] [INFO ] [TELEMETRY      ] PKT seq=0299 sensor=Attitude val= 43.72 lat=0.00ms decode=0.054ms
+[2026-03-22T06:36:07.701Z] [INFO ] [TELEMETRY      ] PKT seq=0150 sensor=Thermal  val= 63.85 lat=0.00ms decode=0.128ms
+[2026-03-22T06:36:07.702Z] [INFO ] [TELEMETRY      ] PKT seq=0300 sensor=Attitude val= 45.77 lat=1.00ms decode=0.082ms
+[2026-03-22T06:36:07.702Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Power drift=-10.25ms
+[2026-03-22T06:36:07.702Z] [INFO ] [TELEMETRY      ] PKT seq=0060 sensor=Power    val= 76.72 lat=1.00ms decode=0.070ms
+[2026-03-22T06:36:07.803Z] [INFO ] [TELEMETRY      ] PKT seq=0301 sensor=Attitude val= 44.19 lat=0.00ms decode=0.130ms
+[2026-03-22T06:36:07.904Z] [INFO ] [TELEMETRY      ] PKT seq=0151 sensor=Thermal  val= 65.98 lat=0.00ms decode=0.084ms
+[2026-03-22T06:36:07.904Z] [INFO ] [TELEMETRY      ] PKT seq=0302 sensor=Attitude val= 46.62 lat=0.00ms decode=0.038ms
+[2026-03-22T06:36:08.005Z] [INFO ] [TELEMETRY      ] PKT seq=0303 sensor=Attitude val= 44.16 lat=0.00ms decode=0.096ms
+[2026-03-22T06:36:08.106Z] [INFO ] [TELEMETRY      ] PKT seq=0152 sensor=Thermal  val= 66.09 lat=0.00ms decode=0.074ms
+[2026-03-22T06:36:08.106Z] [INFO ] [TELEMETRY      ] PKT seq=0304 sensor=Attitude val= 44.97 lat=0.00ms decode=0.030ms
+[2026-03-22T06:36:08.208Z] [INFO ] [TELEMETRY      ] PKT seq=0305 sensor=Attitude val= 43.84 lat=0.00ms decode=0.128ms
+[2026-03-22T06:36:08.208Z] [INFO ] [TELEMETRY      ] PKT seq=0061 sensor=Power    val= 74.14 lat=0.00ms decode=0.082ms
+[2026-03-22T06:36:08.300Z] [INFO ] [TELEMETRY      ] PKT seq=0153 sensor=Thermal  val= 64.78 lat=0.00ms decode=0.059ms
+[2026-03-22T06:36:08.300Z] [INFO ] [TELEMETRY      ] PKT seq=0306 sensor=Attitude val= 45.04 lat=0.00ms decode=0.037ms
+[2026-03-22T06:36:08.402Z] [INFO ] [TELEMETRY      ] PKT seq=0307 sensor=Attitude val= 44.07 lat=0.00ms decode=0.068ms
+[2026-03-22T06:36:08.502Z] [INFO ] [TELEMETRY      ] PKT seq=0154 sensor=Thermal  val= 63.69 lat=0.00ms decode=0.131ms
+[2026-03-22T06:36:08.503Z] [INFO ] [TELEMETRY      ] PKT seq=0308 sensor=Attitude val= 43.37 lat=0.00ms decode=0.118ms
+[2026-03-22T06:36:08.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=62 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:08.550Z] [INFO ] [CMD_DISP       ] DISPATCHED id=62 type=ThermalControl priority=1 wait=1.016ms
+[2026-03-22T06:36:08.607Z] [INFO ] [TELEMETRY      ] PKT seq=0309 sensor=Attitude val= 44.02 lat=0.00ms decode=0.143ms
+[2026-03-22T06:36:08.710Z] [INFO ] [TELEMETRY      ] PKT seq=0155 sensor=Thermal  val= 64.10 lat=0.00ms decode=0.144ms
+[2026-03-22T06:36:08.711Z] [INFO ] [TELEMETRY      ] PKT seq=0310 sensor=Attitude val= 43.94 lat=0.00ms decode=0.140ms
+[2026-03-22T06:36:08.711Z] [INFO ] [TELEMETRY      ] PKT seq=0062 sensor=Power    val= 77.07 lat=0.00ms decode=0.069ms
+[2026-03-22T06:36:08.800Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Attitude drift=-10.35ms
+[2026-03-22T06:36:08.801Z] [INFO ] [TELEMETRY      ] PKT seq=0311 sensor=Attitude val= 46.78 lat=0.00ms decode=0.072ms
+[2026-03-22T06:36:08.901Z] [INFO ] [TELEMETRY      ] PKT seq=0156 sensor=Thermal  val= 64.46 lat=0.00ms decode=0.101ms
+[2026-03-22T06:36:08.901Z] [INFO ] [TELEMETRY      ] PKT seq=0312 sensor=Attitude val= 43.44 lat=0.00ms decode=0.056ms
+[2026-03-22T06:36:09.003Z] [INFO ] [TELEMETRY      ] PKT seq=0313 sensor=Attitude val= 44.26 lat=0.00ms decode=0.135ms
+[2026-03-22T06:36:09.105Z] [INFO ] [TELEMETRY      ] PKT seq=0157 sensor=Thermal  val= 65.53 lat=0.00ms decode=0.134ms
+[2026-03-22T06:36:09.105Z] [INFO ] [TELEMETRY      ] PKT seq=0314 sensor=Attitude val= 43.62 lat=0.00ms decode=0.075ms
+[2026-03-22T06:36:09.207Z] [INFO ] [TELEMETRY      ] PKT seq=0315 sensor=Attitude val= 43.36 lat=0.00ms decode=0.159ms
+[2026-03-22T06:36:09.207Z] [INFO ] [TELEMETRY      ] PKT seq=0063 sensor=Power    val= 73.19 lat=0.00ms decode=0.099ms
+[2026-03-22T06:36:09.307Z] [INFO ] [TELEMETRY      ] PKT seq=0158 sensor=Thermal  val= 63.71 lat=0.00ms decode=0.056ms
+[2026-03-22T06:36:09.308Z] [INFO ] [TELEMETRY      ] PKT seq=0316 sensor=Attitude val= 45.20 lat=0.00ms decode=0.024ms
+[2026-03-22T06:36:09.410Z] [INFO ] [TELEMETRY      ] PKT seq=0317 sensor=Attitude val= 44.28 lat=0.00ms decode=0.059ms
+[2026-03-22T06:36:09.500Z] [INFO ] [TELEMETRY      ] PKT seq=0159 sensor=Thermal  val= 64.86 lat=0.00ms decode=0.098ms
+[2026-03-22T06:36:09.500Z] [INFO ] [TELEMETRY      ] PKT seq=0318 sensor=Attitude val= 46.26 lat=0.00ms decode=0.056ms
+[2026-03-22T06:36:09.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=63 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:09.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=64 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:36:09.553Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=63 type=ThermalControl waited=2.32ms deadline=2ms
+[2026-03-22T06:36:09.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=63 type=ThermalControl priority=1 wait=2.322ms
+[2026-03-22T06:36:09.553Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=63 type=ThermalControl wait=2.322ms
+[2026-03-22T06:36:09.553Z] [INFO ] [CMD_DISP       ] DISPATCHED id=64 type=PowerManagement priority=2 wait=2.390ms
+[2026-03-22T06:36:09.603Z] [INFO ] [TELEMETRY      ] PKT seq=0319 sensor=Attitude val= 43.97 lat=0.00ms decode=0.050ms
+[2026-03-22T06:36:09.703Z] [INFO ] [TELEMETRY      ] PKT seq=0160 sensor=Thermal  val= 65.64 lat=0.00ms decode=0.063ms
+[2026-03-22T06:36:09.704Z] [INFO ] [TELEMETRY      ] PKT seq=0320 sensor=Attitude val= 44.31 lat=0.00ms decode=0.048ms
+[2026-03-22T06:36:09.704Z] [INFO ] [TELEMETRY      ] PKT seq=0064 sensor=Power    val= 74.57 lat=0.00ms decode=0.031ms
+[2026-03-22T06:36:09.805Z] [INFO ] [TELEMETRY      ] PKT seq=0321 sensor=Attitude val= 43.37 lat=0.00ms decode=0.099ms
+[2026-03-22T06:36:09.908Z] [INFO ] [TELEMETRY      ] PKT seq=0161 sensor=Thermal  val= 63.99 lat=0.00ms decode=0.052ms
+[2026-03-22T06:36:09.909Z] [INFO ] [TELEMETRY      ] PKT seq=0322 sensor=Attitude val= 46.48 lat=0.00ms decode=0.028ms
+[2026-03-22T06:36:10.008Z] [INFO ] [TELEMETRY      ] PKT seq=0323 sensor=Attitude val= 43.56 lat=0.00ms decode=0.052ms
+[2026-03-22T06:36:10.110Z] [INFO ] [TELEMETRY      ] PKT seq=0162 sensor=Thermal  val= 65.34 lat=0.00ms decode=0.071ms
+[2026-03-22T06:36:10.110Z] [INFO ] [TELEMETRY      ] PKT seq=0324 sensor=Attitude val= 46.91 lat=0.00ms decode=0.036ms
+[2026-03-22T06:36:10.211Z] [INFO ] [TELEMETRY      ] PKT seq=0325 sensor=Attitude val= 44.00 lat=0.00ms decode=0.098ms
+[2026-03-22T06:36:10.212Z] [INFO ] [TELEMETRY      ] PKT seq=0065 sensor=Power    val= 74.84 lat=0.00ms decode=0.049ms
+[2026-03-22T06:36:10.303Z] [INFO ] [TELEMETRY      ] PKT seq=0163 sensor=Thermal  val= 66.39 lat=0.00ms decode=0.131ms
+[2026-03-22T06:36:10.303Z] [INFO ] [TELEMETRY      ] PKT seq=0326 sensor=Attitude val= 44.58 lat=0.00ms decode=0.078ms
+[2026-03-22T06:36:10.405Z] [INFO ] [TELEMETRY      ] PKT seq=0327 sensor=Attitude val= 44.00 lat=0.00ms decode=0.092ms
+[2026-03-22T06:36:10.507Z] [INFO ] [TELEMETRY      ] PKT seq=0164 sensor=Thermal  val= 63.96 lat=0.00ms decode=0.100ms
+[2026-03-22T06:36:10.507Z] [INFO ] [TELEMETRY      ] PKT seq=0328 sensor=Attitude val= 46.89 lat=0.00ms decode=0.054ms
+[2026-03-22T06:36:10.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=65 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:10.551Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=66 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:36:10.554Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=65 type=ThermalControl waited=3.01ms deadline=2ms
+[2026-03-22T06:36:10.554Z] [INFO ] [CMD_DISP       ] DISPATCHED id=65 type=ThermalControl priority=1 wait=3.010ms
+[2026-03-22T06:36:10.554Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=65 type=ThermalControl wait=3.010ms
+[2026-03-22T06:36:10.554Z] [INFO ] [CMD_DISP       ] DISPATCHED id=66 type=AdjustAntenna priority=3 wait=2.996ms
+[2026-03-22T06:36:10.610Z] [INFO ] [TELEMETRY      ] PKT seq=0329 sensor=Attitude val= 45.79 lat=0.00ms decode=0.078ms
+[2026-03-22T06:36:10.701Z] [INFO ] [TELEMETRY      ] PKT seq=0165 sensor=Thermal  val= 66.37 lat=0.00ms decode=0.095ms
+[2026-03-22T06:36:10.701Z] [INFO ] [TELEMETRY      ] PKT seq=0330 sensor=Attitude val= 45.09 lat=0.00ms decode=0.043ms
+[2026-03-22T06:36:10.701Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Power drift=-10.44ms
+[2026-03-22T06:36:10.701Z] [INFO ] [TELEMETRY      ] PKT seq=0066 sensor=Power    val= 72.73 lat=0.00ms decode=0.027ms
+[2026-03-22T06:36:10.803Z] [INFO ] [TELEMETRY      ] PKT seq=0331 sensor=Attitude val= 44.60 lat=0.00ms decode=0.133ms
+[2026-03-22T06:36:10.908Z] [INFO ] [TELEMETRY      ] PKT seq=0166 sensor=Thermal  val= 64.47 lat=0.00ms decode=0.136ms
+[2026-03-22T06:36:10.908Z] [INFO ] [TELEMETRY      ] PKT seq=0332 sensor=Attitude val= 43.68 lat=0.00ms decode=0.084ms
+[2026-03-22T06:36:11.010Z] [INFO ] [TELEMETRY      ] PKT seq=0333 sensor=Attitude val= 44.16 lat=0.00ms decode=0.157ms
+[2026-03-22T06:36:11.101Z] [INFO ] [TELEMETRY      ] PKT seq=0167 sensor=Thermal  val= 64.41 lat=0.00ms decode=0.066ms
+[2026-03-22T06:36:11.101Z] [INFO ] [TELEMETRY      ] PKT seq=0334 sensor=Attitude val= 44.12 lat=0.00ms decode=0.045ms
+[2026-03-22T06:36:11.203Z] [INFO ] [TELEMETRY      ] PKT seq=0335 sensor=Attitude val= 44.94 lat=0.00ms decode=0.160ms
+[2026-03-22T06:36:11.203Z] [INFO ] [TELEMETRY      ] PKT seq=0067 sensor=Power    val= 72.62 lat=0.00ms decode=0.084ms
+[2026-03-22T06:36:11.307Z] [INFO ] [TELEMETRY      ] PKT seq=0168 sensor=Thermal  val= 65.35 lat=0.00ms decode=0.134ms
+[2026-03-22T06:36:11.308Z] [INFO ] [TELEMETRY      ] PKT seq=0336 sensor=Attitude val= 44.37 lat=1.00ms decode=0.142ms
+[2026-03-22T06:36:11.408Z] [INFO ] [TELEMETRY      ] PKT seq=0337 sensor=Attitude val= 43.77 lat=0.00ms decode=0.054ms
+[2026-03-22T06:36:11.501Z] [INFO ] [TELEMETRY      ] PKT seq=0169 sensor=Thermal  val= 63.88 lat=0.00ms decode=0.071ms
+[2026-03-22T06:36:11.501Z] [INFO ] [TELEMETRY      ] PKT seq=0338 sensor=Attitude val= 46.07 lat=0.00ms decode=0.070ms
+[2026-03-22T06:36:11.548Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=67 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:11.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=68 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:36:11.550Z] [INFO ] [CMD_DISP       ] DISPATCHED id=67 type=ThermalControl priority=1 wait=1.847ms
+[2026-03-22T06:36:11.550Z] [INFO ] [CMD_DISP       ] DISPATCHED id=68 type=PowerManagement priority=2 wait=1.603ms
+[2026-03-22T06:36:11.603Z] [INFO ] [TELEMETRY      ] PKT seq=0339 sensor=Attitude val= 46.53 lat=0.00ms decode=0.096ms
+[2026-03-22T06:36:11.704Z] [INFO ] [TELEMETRY      ] PKT seq=0170 sensor=Thermal  val= 64.13 lat=0.00ms decode=0.134ms
+[2026-03-22T06:36:11.704Z] [INFO ] [TELEMETRY      ] PKT seq=0340 sensor=Attitude val= 44.46 lat=0.00ms decode=0.081ms
+[2026-03-22T06:36:11.704Z] [INFO ] [TELEMETRY      ] PKT seq=0068 sensor=Power    val= 72.65 lat=0.00ms decode=0.070ms
+[2026-03-22T06:36:11.807Z] [INFO ] [TELEMETRY      ] PKT seq=0341 sensor=Attitude val= 44.98 lat=0.00ms decode=0.162ms
+[2026-03-22T06:36:11.910Z] [INFO ] [TELEMETRY      ] PKT seq=0171 sensor=Thermal  val= 65.72 lat=0.00ms decode=0.164ms
+[2026-03-22T06:36:11.910Z] [INFO ] [TELEMETRY      ] PKT seq=0342 sensor=Attitude val= 43.16 lat=0.00ms decode=0.084ms
+[2026-03-22T06:36:12.000Z] [INFO ] [TELEMETRY      ] PKT seq=0343 sensor=Attitude val= 44.59 lat=0.00ms decode=0.135ms
+[2026-03-22T06:36:12.101Z] [INFO ] [TELEMETRY      ] PKT seq=0172 sensor=Thermal  val= 64.49 lat=0.00ms decode=0.128ms
+[2026-03-22T06:36:12.101Z] [INFO ] [TELEMETRY      ] PKT seq=0344 sensor=Attitude val= 45.29 lat=0.00ms decode=0.080ms
+[2026-03-22T06:36:12.201Z] [INFO ] [TELEMETRY      ] PKT seq=0345 sensor=Attitude val= 45.70 lat=0.00ms decode=0.106ms
+[2026-03-22T06:36:12.201Z] [INFO ] [TELEMETRY      ] PKT seq=0069 sensor=Power    val= 75.04 lat=0.00ms decode=0.058ms
+[2026-03-22T06:36:12.301Z] [INFO ] [TELEMETRY      ] PKT seq=0173 sensor=Thermal  val= 64.70 lat=0.00ms decode=0.135ms
+[2026-03-22T06:36:12.302Z] [INFO ] [TELEMETRY      ] PKT seq=0346 sensor=Attitude val= 43.44 lat=0.00ms decode=0.081ms
+[2026-03-22T06:36:12.404Z] [INFO ] [TELEMETRY      ] PKT seq=0347 sensor=Attitude val= 45.47 lat=0.00ms decode=0.133ms
+[2026-03-22T06:36:12.508Z] [INFO ] [TELEMETRY      ] PKT seq=0174 sensor=Thermal  val= 66.00 lat=0.00ms decode=0.126ms
+[2026-03-22T06:36:12.509Z] [INFO ] [TELEMETRY      ] PKT seq=0348 sensor=Attitude val= 43.56 lat=0.00ms decode=0.086ms
+[2026-03-22T06:36:12.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=69 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:12.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=70 type=DataDownlink priority=4 urgent=false
+[2026-03-22T06:36:12.551Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=69 type=ThermalControl waited=2.33ms deadline=2ms
+[2026-03-22T06:36:12.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=69 type=ThermalControl priority=1 wait=2.334ms
+[2026-03-22T06:36:12.551Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=69 type=ThermalControl wait=2.334ms
+[2026-03-22T06:36:12.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=70 type=DataDownlink priority=4 wait=2.150ms
+[2026-03-22T06:36:12.609Z] [INFO ] [TELEMETRY      ] PKT seq=0349 sensor=Attitude val= 45.13 lat=0.00ms decode=0.060ms
+[2026-03-22T06:36:12.710Z] [INFO ] [TELEMETRY      ] PKT seq=0175 sensor=Thermal  val= 63.84 lat=0.00ms decode=0.133ms
+[2026-03-22T06:36:12.710Z] [INFO ] [TELEMETRY      ] PKT seq=0350 sensor=Attitude val= 43.51 lat=1.00ms decode=0.090ms
+[2026-03-22T06:36:12.711Z] [INFO ] [TELEMETRY      ] PKT seq=0070 sensor=Power    val= 75.46 lat=1.00ms decode=0.072ms
+[2026-03-22T06:36:12.801Z] [INFO ] [TELEMETRY      ] PKT seq=0351 sensor=Attitude val= 44.07 lat=0.00ms decode=0.133ms
+[2026-03-22T06:36:12.902Z] [INFO ] [TELEMETRY      ] PKT seq=0176 sensor=Thermal  val= 63.79 lat=0.00ms decode=0.138ms
+[2026-03-22T06:36:12.903Z] [INFO ] [TELEMETRY      ] PKT seq=0352 sensor=Attitude val= 45.02 lat=0.00ms decode=0.084ms
+[2026-03-22T06:36:13.001Z] [INFO ] [TELEMETRY      ] PKT seq=0353 sensor=Attitude val= 43.85 lat=0.00ms decode=0.055ms
+[2026-03-22T06:36:13.106Z] [INFO ] [TELEMETRY      ] PKT seq=0177 sensor=Thermal  val= 64.15 lat=0.00ms decode=0.140ms
+[2026-03-22T06:36:13.106Z] [INFO ] [TELEMETRY      ] PKT seq=0354 sensor=Attitude val= 43.62 lat=0.00ms decode=0.088ms
+[2026-03-22T06:36:13.209Z] [INFO ] [TELEMETRY      ] PKT seq=0355 sensor=Attitude val= 43.53 lat=0.00ms decode=0.092ms
+[2026-03-22T06:36:13.209Z] [INFO ] [TELEMETRY      ] PKT seq=0071 sensor=Power    val= 76.90 lat=0.00ms decode=0.091ms
+[2026-03-22T06:36:13.301Z] [INFO ] [TELEMETRY      ] PKT seq=0178 sensor=Thermal  val= 63.56 lat=0.00ms decode=0.098ms
+[2026-03-22T06:36:13.302Z] [INFO ] [TELEMETRY      ] PKT seq=0356 sensor=Attitude val= 45.53 lat=0.00ms decode=0.050ms
+[2026-03-22T06:36:13.404Z] [INFO ] [TELEMETRY      ] PKT seq=0357 sensor=Attitude val= 44.13 lat=0.00ms decode=0.065ms
+[2026-03-22T06:36:13.505Z] [INFO ] [TELEMETRY      ] PKT seq=0179 sensor=Thermal  val= 66.11 lat=0.00ms decode=0.161ms
+[2026-03-22T06:36:13.505Z] [INFO ] [TELEMETRY      ] PKT seq=0358 sensor=Attitude val= 45.07 lat=0.00ms decode=0.083ms
+[2026-03-22T06:36:13.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=71 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:13.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=72 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:36:13.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=73 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:36:13.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=71 type=ThermalControl priority=1 wait=1.531ms
+[2026-03-22T06:36:13.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=72 type=PowerManagement priority=2 wait=1.350ms
+[2026-03-22T06:36:13.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=73 type=AdjustAntenna priority=3 wait=1.330ms
+[2026-03-22T06:36:13.610Z] [INFO ] [TELEMETRY      ] PKT seq=0359 sensor=Attitude val= 44.46 lat=0.00ms decode=0.143ms
+[2026-03-22T06:36:13.702Z] [INFO ] [TELEMETRY      ] PKT seq=0180 sensor=Thermal  val= 64.72 lat=0.00ms decode=0.129ms
+[2026-03-22T06:36:13.702Z] [INFO ] [TELEMETRY      ] PKT seq=0360 sensor=Attitude val= 46.36 lat=0.00ms decode=0.084ms
+[2026-03-22T06:36:13.703Z] [INFO ] [TELEMETRY      ] PKT seq=0072 sensor=Power    val= 74.95 lat=1.00ms decode=0.070ms
+[2026-03-22T06:36:13.807Z] [INFO ] [TELEMETRY      ] PKT seq=0361 sensor=Attitude val= 44.72 lat=0.00ms decode=0.152ms
+[2026-03-22T06:36:13.911Z] [INFO ] [TELEMETRY      ] PKT seq=0181 sensor=Thermal  val= 64.60 lat=0.00ms decode=0.175ms
+[2026-03-22T06:36:13.911Z] [INFO ] [TELEMETRY      ] PKT seq=0362 sensor=Attitude val= 45.89 lat=0.00ms decode=0.089ms
+[2026-03-22T06:36:14.000Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Attitude drift=-11.35ms
+[2026-03-22T06:36:14.000Z] [INFO ] [TELEMETRY      ] PKT seq=0363 sensor=Attitude val= 46.58 lat=0.00ms decode=0.070ms
+[2026-03-22T06:36:14.100Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Thermal drift=-10.75ms
+[2026-03-22T06:36:14.100Z] [INFO ] [TELEMETRY      ] PKT seq=0182 sensor=Thermal  val= 64.19 lat=0.00ms decode=0.087ms
+[2026-03-22T06:36:14.100Z] [INFO ] [TELEMETRY      ] PKT seq=0364 sensor=Attitude val= 45.65 lat=0.00ms decode=0.048ms
+[2026-03-22T06:36:14.203Z] [INFO ] [TELEMETRY      ] PKT seq=0365 sensor=Attitude val= 46.58 lat=0.00ms decode=0.062ms
+[2026-03-22T06:36:14.204Z] [INFO ] [TELEMETRY      ] PKT seq=0073 sensor=Power    val= 75.34 lat=0.00ms decode=0.023ms
+[2026-03-22T06:36:14.304Z] [INFO ] [TELEMETRY      ] PKT seq=0183 sensor=Thermal  val= 64.94 lat=0.00ms decode=0.103ms
+[2026-03-22T06:36:14.304Z] [INFO ] [TELEMETRY      ] PKT seq=0366 sensor=Attitude val= 43.47 lat=0.00ms decode=0.059ms
+[2026-03-22T06:36:14.404Z] [INFO ] [TELEMETRY      ] PKT seq=0367 sensor=Attitude val= 44.30 lat=0.00ms decode=0.097ms
+[2026-03-22T06:36:14.506Z] [INFO ] [TELEMETRY      ] PKT seq=0184 sensor=Thermal  val= 63.51 lat=0.00ms decode=0.090ms
+[2026-03-22T06:36:14.506Z] [INFO ] [TELEMETRY      ] PKT seq=0368 sensor=Attitude val= 45.13 lat=0.00ms decode=0.086ms
+[2026-03-22T06:36:14.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=74 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:14.551Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=74 type=ThermalControl waited=2.53ms deadline=2ms
+[2026-03-22T06:36:14.551Z] [INFO ] [CMD_DISP       ] DISPATCHED id=74 type=ThermalControl priority=1 wait=2.528ms
+[2026-03-22T06:36:14.551Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=74 type=ThermalControl wait=2.528ms
+[2026-03-22T06:36:14.610Z] [INFO ] [TELEMETRY      ] PKT seq=0369 sensor=Attitude val= 46.43 lat=0.00ms decode=0.079ms
+[2026-03-22T06:36:14.701Z] [INFO ] [TELEMETRY      ] PKT seq=0185 sensor=Thermal  val= 64.51 lat=0.00ms decode=0.094ms
+[2026-03-22T06:36:14.701Z] [INFO ] [TELEMETRY      ] PKT seq=0370 sensor=Attitude val= 43.39 lat=0.00ms decode=0.058ms
+[2026-03-22T06:36:14.701Z] [INFO ] [TELEMETRY      ] PKT seq=0074 sensor=Power    val= 75.89 lat=0.00ms decode=0.042ms
+[2026-03-22T06:36:14.805Z] [INFO ] [TELEMETRY      ] PKT seq=0371 sensor=Attitude val= 44.46 lat=0.00ms decode=0.126ms
+[2026-03-22T06:36:14.910Z] [INFO ] [TELEMETRY      ] PKT seq=0186 sensor=Thermal  val= 65.58 lat=0.00ms decode=0.090ms
+[2026-03-22T06:36:14.910Z] [INFO ] [TELEMETRY      ] PKT seq=0372 sensor=Attitude val= 45.58 lat=0.00ms decode=0.081ms
+[2026-03-22T06:36:15.000Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Attitude drift=-10.33ms
+[2026-03-22T06:36:15.000Z] [INFO ] [TELEMETRY      ] PKT seq=0373 sensor=Attitude val= 45.60 lat=0.00ms decode=0.136ms
+[2026-03-22T06:36:15.100Z] [INFO ] [TELEMETRY      ] PKT seq=0187 sensor=Thermal  val= 64.46 lat=0.00ms decode=0.072ms
+[2026-03-22T06:36:15.100Z] [INFO ] [TELEMETRY      ] PKT seq=0374 sensor=Attitude val= 43.84 lat=0.00ms decode=0.058ms
+[2026-03-22T06:36:15.203Z] [INFO ] [TELEMETRY      ] PKT seq=0375 sensor=Attitude val= 43.03 lat=0.00ms decode=0.090ms
+[2026-03-22T06:36:15.204Z] [INFO ] [TELEMETRY      ] PKT seq=0075 sensor=Power    val= 76.79 lat=0.00ms decode=0.072ms
+[2026-03-22T06:36:15.304Z] [INFO ] [TELEMETRY      ] PKT seq=0188 sensor=Thermal  val= 64.00 lat=0.00ms decode=0.179ms
+[2026-03-22T06:36:15.304Z] [INFO ] [TELEMETRY      ] PKT seq=0376 sensor=Attitude val= 44.70 lat=0.00ms decode=0.081ms
+[2026-03-22T06:36:15.407Z] [INFO ] [TELEMETRY      ] PKT seq=0377 sensor=Attitude val= 46.38 lat=0.00ms decode=0.135ms
+[2026-03-22T06:36:15.509Z] [INFO ] [TELEMETRY      ] PKT seq=0189 sensor=Thermal  val= 63.69 lat=0.00ms decode=0.174ms
+[2026-03-22T06:36:15.509Z] [INFO ] [TELEMETRY      ] PKT seq=0378 sensor=Attitude val= 44.87 lat=0.00ms decode=0.086ms
+[2026-03-22T06:36:15.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=75 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:15.550Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=76 type=PowerManagement priority=2 urgent=false
+[2026-03-22T06:36:15.552Z] [WARN ] [CMD_DISP       ] DEADLINE MISSED id=75 type=ThermalControl waited=2.54ms deadline=2ms
+[2026-03-22T06:36:15.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=75 type=ThermalControl priority=1 wait=2.544ms
+[2026-03-22T06:36:15.552Z] [ALERT] [CMD_DISP       ] URGENT deadline breach id=75 type=ThermalControl wait=2.544ms
+[2026-03-22T06:36:15.552Z] [INFO ] [CMD_DISP       ] DISPATCHED id=76 type=PowerManagement priority=2 wait=2.480ms
+[2026-03-22T06:36:15.610Z] [INFO ] [TELEMETRY      ] PKT seq=0379 sensor=Attitude val= 45.10 lat=0.00ms decode=0.054ms
+[2026-03-22T06:36:15.701Z] [INFO ] [TELEMETRY      ] PKT seq=0190 sensor=Thermal  val= 65.20 lat=0.00ms decode=0.098ms
+[2026-03-22T06:36:15.702Z] [INFO ] [TELEMETRY      ] PKT seq=0380 sensor=Attitude val= 43.72 lat=0.00ms decode=0.086ms
+[2026-03-22T06:36:15.702Z] [INFO ] [TELEMETRY      ] PKT seq=0076 sensor=Power    val= 75.22 lat=0.00ms decode=0.072ms
+[2026-03-22T06:36:15.802Z] [INFO ] [TELEMETRY      ] PKT seq=0381 sensor=Attitude val= 43.60 lat=0.00ms decode=0.132ms
+[2026-03-22T06:36:15.906Z] [INFO ] [TELEMETRY      ] PKT seq=0191 sensor=Thermal  val= 64.99 lat=0.00ms decode=0.132ms
+[2026-03-22T06:36:15.907Z] [INFO ] [TELEMETRY      ] PKT seq=0382 sensor=Attitude val= 45.29 lat=0.00ms decode=0.084ms
+[2026-03-22T06:36:16.007Z] [INFO ] [TELEMETRY      ] PKT seq=0383 sensor=Attitude val= 43.85 lat=0.00ms decode=0.167ms
+[2026-03-22T06:36:16.100Z] [INFO ] [TELEMETRY      ] PKT seq=0192 sensor=Thermal  val= 65.90 lat=0.00ms decode=0.133ms
+[2026-03-22T06:36:16.101Z] [INFO ] [TELEMETRY      ] PKT seq=0384 sensor=Attitude val= 46.39 lat=0.00ms decode=0.082ms
+[2026-03-22T06:36:16.201Z] [INFO ] [TELEMETRY      ] PKT seq=0385 sensor=Attitude val= 45.08 lat=0.00ms decode=0.128ms
+[2026-03-22T06:36:16.202Z] [INFO ] [TELEMETRY      ] PKT seq=0077 sensor=Power    val= 73.02 lat=0.00ms decode=0.083ms
+[2026-03-22T06:36:16.302Z] [INFO ] [TELEMETRY      ] PKT seq=0193 sensor=Thermal  val= 65.25 lat=0.00ms decode=0.056ms
+[2026-03-22T06:36:16.303Z] [INFO ] [TELEMETRY      ] PKT seq=0386 sensor=Attitude val= 45.50 lat=0.00ms decode=0.038ms
+[2026-03-22T06:36:16.405Z] [INFO ] [TELEMETRY      ] PKT seq=0387 sensor=Attitude val= 46.78 lat=0.00ms decode=0.097ms
+[2026-03-22T06:36:16.512Z] [INFO ] [TELEMETRY      ] PKT seq=0194 sensor=Thermal  val= 65.41 lat=0.00ms decode=0.051ms
+[2026-03-22T06:36:16.513Z] [INFO ] [TELEMETRY      ] PKT seq=0388 sensor=Attitude val= 45.57 lat=0.00ms decode=0.027ms
+[2026-03-22T06:36:16.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=77 type=ThermalControl priority=1 urgent=true
+[2026-03-22T06:36:16.549Z] [INFO ] [CMD_GEN        ] Scheduled cmd id=78 type=AdjustAntenna priority=3 urgent=false
+[2026-03-22T06:36:16.549Z] [INFO ] [CMD_DISP       ] DISPATCHED id=77 type=ThermalControl priority=1 wait=0.355ms
+[2026-03-22T06:36:16.549Z] [INFO ] [CMD_DISP       ] DISPATCHED id=78 type=AdjustAntenna priority=3 wait=0.138ms
+[2026-03-22T06:36:16.601Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Attitude drift=-11.47ms
+[2026-03-22T06:36:16.601Z] [INFO ] [TELEMETRY      ] PKT seq=0389 sensor=Attitude val= 45.48 lat=0.00ms decode=0.053ms
+[2026-03-22T06:36:16.702Z] [WARN ] [TELEMETRY      ] Reception drift sensor=Thermal drift=-10.11ms
+[2026-03-22T06:36:16.702Z] [INFO ] [TELEMETRY      ] PKT seq=0195 sensor=Thermal  val= 65.44 lat=0.00ms decode=0.053ms
+[2026-03-22T06:36:16.703Z] [INFO ] [TELEMETRY      ] PKT seq=0390 sensor=Attitude val= 43.62 lat=0.00ms decode=0.041ms
+[2026-03-22T06:36:16.703Z] [INFO ] [TELEMETRY      ] PKT seq=0078 sensor=Power    val= 74.43 lat=0.00ms decode=0.021ms
+[2026-03-22T06:36:16.804Z] [INFO ] [TELEMETRY      ] PKT seq=0391 sensor=Attitude val= 44.02 lat=0.00ms decode=0.097ms
+[2026-03-22T06:36:16.906Z] [INFO ] [TELEMETRY      ] PKT seq=0196 sensor=Thermal  val= 65.71 lat=0.00ms decode=0.094ms
+[2026-03-22T06:36:16.906Z] [INFO ] [TELEMETRY      ] PKT seq=0392 sensor=Attitude val= 44.27 lat=0.00ms decode=0.057ms
+[2026-03-22T06:36:17.011Z] [INFO ] [TELEMETRY      ] PKT seq=0393 sensor=Attitude val= 45.95 lat=0.00ms decode=0.161ms
+[2026-03-22T06:36:17.102Z] [INFO ] [TELEMETRY      ] PKT seq=0197 sensor=Thermal  val= 65.12 lat=0.00ms decode=0.134ms
+[2026-03-22T06:36:17.103Z] [INFO ] [TELEMETRY      ] PKT seq=0394 sensor=Attitude val= 46.17 lat=0.00ms decode=0.083ms
+[2026-03-22T06:36:17.205Z] [INFO ] [TELEMETRY      ] PKT seq=0395 sensor=Attitude val= 43.46 lat=0.00ms decode=0.163ms
+[2026-03-22T06:36:17.205Z] [INFO ] [TELEMETRY      ] PKT seq=0079 sensor=Power    val= 74.64 lat=0.00ms decode=0.085ms
+[2026-03-22T06:36:17.304Z] [INFO ] [TELEMETRY      ] PKT seq=0198 sensor=Thermal  val= 63.97 lat=0.00ms decode=0.082ms
+[2026-03-22T06:36:17.304Z] [INFO ] [TELEMETRY      ] PKT seq=0396 sensor=Attitude val= 45.15 lat=0.00ms decode=0.051ms
+[2026-03-22T06:36:17.407Z] [INFO ] [TELEMETRY      ] PKT seq=0397 sensor=Attitude val= 45.34 lat=0.00ms decode=0.129ms
+[2026-03-22T06:36:17.500Z] [INFO ] [MAIN           ] Shutdown signal received
+[2026-03-22T06:36:17.500Z] [INFO ] [MONITOR        ] 
+[2026-03-22T06:36:17.500Z] [INFO ] [MONITOR        ] ╔═══════════════════════════════════════════╗
+[2026-03-22T06:36:17.500Z] [INFO ] [MONITOR        ] ║         FINAL SIMULATION REPORT           ║
+[2026-03-22T06:36:17.500Z] [INFO ] [MONITOR        ] ╚═══════════════════════════════════════════╝
+[2026-03-22T06:36:17.500Z] [INFO ] [MONITOR        ] ══════════════ PERFORMANCE REPORT ══════════════
+[2026-03-22T06:36:17.500Z] [INFO ] [MONITOR        ] Elapsed: 0.0s
+[2026-03-22T06:36:17.500Z] [INFO ] [MONITOR        ] ── Telemetry ─────────────────────────────────
+[2026-03-22T06:36:17.500Z] [INFO ] [MONITOR        ]   Packets received:        677
+[2026-03-22T06:36:17.500Z] [INFO ] [MONITOR        ]   Packets missed/corrupt:  0
+[2026-03-22T06:36:17.500Z] [INFO ] [MONITOR        ]   Loss-of-contact events:  0
+[2026-03-22T06:36:17.500Z] [INFO ] [MONITOR        ]   Avg decode latency:      0.090 ms  (max 0.277 ms)
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ]   Reception jitter (σ):    4.669 ms
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ] ── Commands ──────────────────────────────────
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ]   Dispatched:              78
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ]   Rejected (interlock):    0
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ]   Missed deadlines:        27
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ]   Avg dispatch latency:    0.073 ms
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ]   Uplink jitter (σ):       499.871 ms
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ] ── Faults ────────────────────────────────────
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ]   Faults received:         0
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ]   Faults resolved:         0
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ]   Interlock activations:   0
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ]   Critical ground alerts:  0
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ]   Avg fault recovery:      0.000 ms  (max 0.000 ms)
+[2026-03-22T06:36:17.501Z] [INFO ] [MONITOR        ] ═════════════════════════════════════════════
+[2026-03-22T06:36:17.501Z] [INFO ] [MAIN           ] Simulation ended
